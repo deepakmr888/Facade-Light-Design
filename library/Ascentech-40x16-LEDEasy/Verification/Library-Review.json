@@ -1,0 +1,340 @@
+{
+  "status": "PASS",
+  "scope": "Native file/application functionality passes; stylistic approximations are separate and explicit. No hardware or exhaustive per-frame pacing test.",
+  "effects": {
+    "1": {
+      "file": "Individual-Effects/01-Left-to-Right-Chase.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 38,
+      "wrap_times_s": [
+        5.0088064999999995,
+        10.6413041
+      ],
+      "SHA256": "ce47e433e6d45b7bf3fff74568eb9f5b08fb4fab3894eb27bd745f5af5bb7310"
+    },
+    "2": {
+      "file": "Individual-Effects/02-Right-to-Left-Chase.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 31,
+      "wrap_times_s": [
+        5.086439599999999,
+        10.698705499999999
+      ],
+      "SHA256": "9b4362923b12f9c16f0855d4d70236df8a50ed2cfd2d28c12ad829e7bac25619"
+    },
+    "3": {
+      "file": "Individual-Effects/03-Single-Comet-with-Trail.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 39,
+      "wrap_times_s": [
+        5.0811727,
+        10.6293647
+      ],
+      "SHA256": "370c2522ca805e9a3dd40b4064f342cf6f5115f7e9c7de8e287bf1bc744d3819"
+    },
+    "4": {
+      "file": "Individual-Effects/04-Dual-Opposing-Comets.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 40,
+      "wrap_times_s": [
+        5.0799508,
+        10.6108183
+      ],
+      "SHA256": "7e24ba635df3c5cdcb61ec14a21cb65bebeb759f3de40437091dbe6949b32fcb"
+    },
+    "5": {
+      "file": "Individual-Effects/05-Horizontal-Rainbow-Wave.yme",
+      "frames": 147,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 40,
+      "wrap_times_s": [
+        6.3355732
+      ],
+      "SHA256": "9d32ba5ed54adc81040812fc9b25ab28059fd5a1863e2f79a1e54065c21a604d"
+    },
+    "6": {
+      "file": "Individual-Effects/06-Blue-Ocean-Flow.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "Three counterflow row bands with blue/cyan steps; a pixel-wave approximation, not a fluid simulation.",
+      "distinct_recorded_patterns": 31,
+      "wrap_times_s": [
+        4.9863452,
+        10.588712
+      ],
+      "SHA256": "c005def85dceca92b85378f8e442b462815f80ee7ef6d5c4f04681d04bc1d45c"
+    },
+    "7": {
+      "file": "Individual-Effects/07-Vertical-Waterfall.yme",
+      "frames": 96,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 16,
+      "wrap_times_s": [
+        3.8728076,
+        8.451041499999999
+      ],
+      "SHA256": "5c4aafab0564cb3ecb4c7a8e4478c86a04fa0f4e6f4756677fc189959d186016"
+    },
+    "8": {
+      "file": "Individual-Effects/08-Reverse-Vertical-Waterfall.yme",
+      "frames": 96,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 16,
+      "wrap_times_s": [
+        3.7889095,
+        8.2481223
+      ],
+      "SHA256": "5cb47834b17da1a9b549b1b26664ed24c20bc45571e53cd6f47725901e5d62aa"
+    },
+    "9": {
+      "file": "Individual-Effects/09-Diagonal-Colour-Sweep.yme",
+      "frames": 147,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 42,
+      "wrap_times_s": [
+        6.327060599999999
+      ],
+      "SHA256": "0a4ed64cb09d9a4450da7f52fd5348a2b4ddd0bf60fb50470f16868653c9a1c7"
+    },
+    "10": {
+      "file": "Individual-Effects/10-Alternating-Row-Chase.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 38,
+      "wrap_times_s": [
+        5.0803058,
+        10.6028779
+      ],
+      "SHA256": "ffd475397ab9c5d1985c2a44a34b04a9a942b1ac032a5be8fda04d57c77b7b37"
+    },
+    "11": {
+      "file": "Individual-Effects/11-Centre-Out-Expansion.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "Recorded white-front radial motion outward.",
+      "distinct_recorded_patterns": 20,
+      "wrap_times_s": [
+        4.9725679,
+        10.6168441
+      ],
+      "SHA256": "b88910ab70b5087e5e9a92c194e51c84f80a1c04d86e25e5cc240285b5fc72dc"
+    },
+    "12": {
+      "file": "Individual-Effects/12-Outside-In-Convergence.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "Recorded white-front radial motion inward; native reversed frame order.",
+      "distinct_recorded_patterns": 20,
+      "wrap_times_s": [
+        5.0712908,
+        10.6417544
+      ],
+      "SHA256": "d30570a6717237948d71f35707f4fb6fc7583feb323e9cb95bfd2afb4358cfd9"
+    },
+    "13": {
+      "file": "Individual-Effects/13-Gold-White-Luxury-Shimmer.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 35,
+      "wrap_times_s": [
+        5.001536499999999,
+        10.718341899999999
+      ],
+      "SHA256": "0e81344a5e0ea660563969c7edb4beabcc6c7e60dc1399d527847f195a3872b9"
+    },
+    "14": {
+      "file": "Individual-Effects/14-Corporate-Cyan-Green-Flow.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 5,
+      "wrap_times_s": [
+        5.038016799999999,
+        10.6170294
+      ],
+      "SHA256": "f6c04fd2b1c7691da2d4bee1f53037e44621c8b6f0895f97c91086a502daa920"
+    },
+    "15": {
+      "file": "Individual-Effects/15-Gentle-Neon-Pulse.yme",
+      "frames": 130,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 33,
+      "wrap_times_s": [
+        5.5446624,
+        11.5581693
+      ],
+      "SHA256": "84f4d182fb54b76c2a1b81c9aaab144cc6b613f00c123489a5e4c2af593e3760"
+    },
+    "16": {
+      "file": "Individual-Effects/16-Sparkle-Twinkle.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "24native random1x1 blocks with Breath; synchronized breathing accents, not independent simulated particle lifetimes.",
+      "distinct_recorded_patterns": 57,
+      "wrap_times_s": [
+        5.0434432,
+        10.6342886
+      ],
+      "SHA256": "4f46ffe17267d7c0b38eee7d64f75b543039f0128319e2d06b9dc59d2d2493af"
+    },
+    "17": {
+      "file": "Individual-Effects/17-Moving-Colour-Blocks.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "",
+      "distinct_recorded_patterns": 10,
+      "wrap_times_s": [
+        5.1349292,
+        10.602523099999999
+      ],
+      "SHA256": "19fbb41ae9f0e35bcfc376774567a005567dc46bee0262f5c6304bfa1b328f1d"
+    },
+    "18": {
+      "file": "Individual-Effects/18-Breathing-Full-Matrix-Glow.yme",
+      "frames": 130,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "Uniform native brightness ramp; software intensity only.",
+      "distinct_recorded_patterns": 34,
+      "wrap_times_s": [
+        5.4815678,
+        11.600339499999999
+      ],
+      "SHA256": "1078434735e61be545e85299108aec2facb3e935371627ce687e555ba60bba87"
+    },
+    "19": {
+      "file": "Individual-Effects/19-Checkerboard-Colour-Shift.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PARTIAL",
+      "note": "Checkerboard geometry and colour changes verified; fast native tile switching, omitted from the premium mixed shows. Not claimed to be a slow crossfade.",
+      "distinct_recorded_patterns": 6,
+      "wrap_times_s": [
+        5.0220608,
+        10.5706398
+      ],
+      "SHA256": "641341e3344cadc1dda4579ec8d05838bce78d35839a7a90ad819d1a1adac571"
+    },
+    "20": {
+      "file": "Individual-Effects/20-Synchronized-Row-Wave.yme",
+      "frames": 120,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PARTIAL",
+      "note": "Coordinated native Symmetry wave; a mirrored pixel-wave approximation, not a continuous sine-wave simulation.",
+      "distinct_recorded_patterns": 20,
+      "wrap_times_s": [
+        5.1228185,
+        10.5775253
+      ],
+      "SHA256": "4b337d1c9c8b85931895c1623d0a5c80e6b8b8e15c1ea7879fea55d8359d2c54"
+    },
+    "21": {
+      "file": "Individual-Effects/21-Ascentech-Scrolling-Name.yme",
+      "frames": 205,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "style": "PASS",
+      "note": "Exact name entered natively; Arial9, leftward20-column displacement between20-frame seek samples; vertical margins verified. Whole phrase appears over time.",
+      "distinct_recorded_patterns": 82,
+      "wrap_times_s": [
+        9.0923351,
+        18.4443114
+      ],
+      "SHA256": "3d834c5faccb3305b264802e5f408f07285439c694310f81084b88950cc55b9f"
+    }
+  }
+}

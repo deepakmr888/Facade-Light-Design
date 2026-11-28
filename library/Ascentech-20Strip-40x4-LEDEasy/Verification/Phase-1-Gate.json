@@ -1,0 +1,322 @@
+{
+  "status": "PASS",
+  "matrix": [
+    40,
+    4
+  ],
+  "native_sculpt_total": 160,
+  "native_logical_port_counts": [
+    40,
+    40,
+    40,
+    40
+  ],
+  "row_sequence_and_all_test": "PASS",
+  "strip_group_tests": [
+    {
+      "strip": "S01",
+      "row": 1,
+      "columns": [
+        1,
+        8
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S02",
+      "row": 1,
+      "columns": [
+        9,
+        16
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S03",
+      "row": 1,
+      "columns": [
+        17,
+        24
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S04",
+      "row": 1,
+      "columns": [
+        25,
+        32
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S05",
+      "row": 1,
+      "columns": [
+        33,
+        40
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S06",
+      "row": 2,
+      "columns": [
+        1,
+        8
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S07",
+      "row": 2,
+      "columns": [
+        9,
+        16
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S08",
+      "row": 2,
+      "columns": [
+        17,
+        24
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S09",
+      "row": 2,
+      "columns": [
+        25,
+        32
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S10",
+      "row": 2,
+      "columns": [
+        33,
+        40
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S11",
+      "row": 3,
+      "columns": [
+        1,
+        8
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S12",
+      "row": 3,
+      "columns": [
+        9,
+        16
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S13",
+      "row": 3,
+      "columns": [
+        17,
+        24
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S14",
+      "row": 3,
+      "columns": [
+        25,
+        32
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S15",
+      "row": 3,
+      "columns": [
+        33,
+        40
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S16",
+      "row": 4,
+      "columns": [
+        1,
+        8
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S17",
+      "row": 4,
+      "columns": [
+        9,
+        16
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S18",
+      "row": 4,
+      "columns": [
+        17,
+        24
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S19",
+      "row": 4,
+      "columns": [
+        25,
+        32
+      ],
+      "observed_lit_pixels": 8
+    },
+    {
+      "strip": "S20",
+      "row": 4,
+      "columns": [
+        33,
+        40
+      ],
+      "observed_lit_pixels": 8
+    }
+  ],
+  "strip_coverage_unique_logical_cells": 160,
+  "duplicate_expected_cells": 0,
+  "missing_expected_cells": 0,
+  "moving_pixel_live_samples": 274,
+  "moving_pixel_columns_observed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "loops": {
+    "map-rows": {
+      "captures": 55,
+      "wraps": [
+        {
+          "from": "99",
+          "to": "4",
+          "elapsed_s": 4.1295852
+        },
+        {
+          "from": "99",
+          "to": "5",
+          "elapsed_s": 8.8012671
+        }
+      ]
+    },
+    "map-moving": {
+      "captures": 274,
+      "wraps": [
+        {
+          "from": "39",
+          "to": "2",
+          "elapsed_s": 1.2560974999999999
+        },
+        {
+          "from": "39",
+          "to": "2",
+          "elapsed_s": 3.108174
+        },
+        {
+          "from": "40",
+          "to": "2",
+          "elapsed_s": 4.9292824
+        },
+        {
+          "from": "40",
+          "to": "2",
+          "elapsed_s": 6.7849045
+        },
+        {
+          "from": "40",
+          "to": "2",
+          "elapsed_s": 8.586941
+        },
+        {
+          "from": "39",
+          "to": "2",
+          "elapsed_s": 10.4257949
+        },
+        {
+          "from": "40",
+          "to": "2",
+          "elapsed_s": 12.282238699999999
+        },
+        {
+          "from": "40",
+          "to": "2",
+          "elapsed_s": 14.127906999999999
+        }
+      ]
+    },
+    "map-strips": {
+      "captures": 114,
+      "wraps": [
+        {
+          "from": "198",
+          "to": "3",
+          "elapsed_s": 8.7762694
+        },
+        {
+          "from": "199",
+          "to": "5",
+          "elapsed_s": 18.1844666
+        }
+      ]
+    }
+  },
+  "Deepak_files_unchanged": 55,
+  "scope": "Native Sculpt counts and geometry, native saved/reopened Design frame diagnostics and pixel reading of actual screenshots; CSV derived from UI authoring parameters. No controller/hardware address decode or physical test."
+}

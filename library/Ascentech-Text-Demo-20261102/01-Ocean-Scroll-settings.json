@@ -1,0 +1,14 @@
+{
+  "text": "ASCENTECH LIGHTNING SOLUTION",
+  "colour": "#00e6ff",
+  "pattern": "Scroll left",
+  "background": "Animated with pattern",
+  "background_colour": "#153d66",
+  "speed": 12,
+  "uppercase": true,
+  "width": 12,
+  "height": 10,
+  "start": "top-right",
+  "route": "row-serpentine",
+  "font": "5x7 pixel"
+}

@@ -1,0 +1,32 @@
+[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C8E98DF30C807D81A5E0B12C08C26C8AF375AA2FA08E04F1D97A45962142195C",
+        "Path":  "C:\\Users\\admin\\Desktop\\xLights Designs\\Deepak-LEDEasy-Advanced-Tests\\baseline\\01-Static-Cyan-White.yme"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A7B7F4D596ED5AB30393E4DDFA77BCCBC01F8D021E8FCC11E099FF1A826DA7BB",
+        "Path":  "C:\\Users\\admin\\Desktop\\xLights Designs\\Deepak-LEDEasy-Advanced-Tests\\baseline\\02-Right-to-Left-Scrolling.yme"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "39E6F31C771F0ED7F9CA5773118FE98F9E63E99CFEEADA482D4A1058AA8A61CD",
+        "Path":  "C:\\Users\\admin\\Desktop\\xLights Designs\\Deepak-LEDEasy-Advanced-Tests\\baseline\\03-Multicolour-Text.yme"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8C0738251CD91BD1E5475133DC21CF014D9A05CBADCA13BB126C6CE13EACE8C3",
+        "Path":  "C:\\Users\\admin\\Desktop\\xLights Designs\\Deepak-LEDEasy-Advanced-Tests\\baseline\\04-Fade-In-Out.yme"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AF520432E2E0602463BAA0C0287B0B7F81CADB93FBD613A77D0221D042C39949",
+        "Path":  "C:\\Users\\admin\\Desktop\\xLights Designs\\Deepak-LEDEasy-Advanced-Tests\\baseline\\05-Typewriter.yme"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9F8A3318BD12895AAF9557D6AA663DD31342E6E14B1600E3BA45A196FE88655C",
+        "Path":  "C:\\Users\\admin\\Desktop\\xLights Designs\\Deepak-LEDEasy-Advanced-Tests\\baseline\\06-Gentle-Neon-Pulse.yme"
+    }
+]

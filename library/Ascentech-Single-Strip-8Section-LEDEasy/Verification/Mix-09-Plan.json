@@ -1,0 +1,36 @@
+{
+  "file": "Mixed-Shows/09-Mix-Colour-Play.yme",
+  "frames": 254,
+  "timeline": [
+    {
+      "effect": 5,
+      "start": 1,
+      "end": 98
+    },
+    {
+      "effect": "dark",
+      "start": 99,
+      "end": 102
+    },
+    {
+      "effect": 2,
+      "start": 103,
+      "end": 166
+    },
+    {
+      "effect": "dark",
+      "start": 167,
+      "end": 170
+    },
+    {
+      "effect": 7,
+      "start": 171,
+      "end": 250
+    },
+    {
+      "effect": "dark",
+      "start": 251,
+      "end": 254
+    }
+  ]
+}

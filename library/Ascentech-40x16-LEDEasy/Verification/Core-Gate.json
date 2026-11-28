@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "effects": {
+    "effect-03": {
+      "file": "Individual-Effects/03-Single-Comet-with-Trail.yme",
+      "wrap_times": [
+        5.0811727,
+        10.6293647
+      ],
+      "distinct_live_patterns": 39,
+      "SHA256": "370c2522ca805e9a3dd40b4064f342cf6f5115f7e9c7de8e287bf1bc744d3819"
+    },
+    "effect-07": {
+      "file": "Individual-Effects/07-Vertical-Waterfall.yme",
+      "wrap_times": [
+        3.8728076,
+        8.451041499999999
+      ],
+      "distinct_live_patterns": 16,
+      "SHA256": "5c4aafab0564cb3ecb4c7a8e4478c86a04fa0f4e6f4756677fc189959d186016"
+    },
+    "effect-09": {
+      "file": "Individual-Effects/09-Diagonal-Colour-Sweep.yme",
+      "wrap_times": [
+        6.327060599999999
+      ],
+      "distinct_live_patterns": 42,
+      "SHA256": "0a4ed64cb09d9a4450da7f52fd5348a2b4ddd0bf60fb50470f16868653c9a1c7"
+    },
+    "effect-13": {
+      "file": "Individual-Effects/13-Gold-White-Luxury-Shimmer.yme",
+      "wrap_times": [
+        5.001536499999999,
+        10.718341899999999
+      ],
+      "distinct_live_patterns": 35,
+      "SHA256": "0e81344a5e0ea660563969c7edb4beabcc6c7e60dc1399d527847f195a3872b9"
+    }
+  }
+}

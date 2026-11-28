@@ -1,0 +1,76 @@
+{
+  "file": "Mixed-Shows/10-Mix-All-Seven-Demo.yme",
+  "frames": 310,
+  "timeline": [
+    {
+      "effect": 1,
+      "start": 1,
+      "end": 32
+    },
+    {
+      "effect": "dark",
+      "start": 33,
+      "end": 36
+    },
+    {
+      "effect": 2,
+      "start": 37,
+      "end": 68
+    },
+    {
+      "effect": "dark",
+      "start": 69,
+      "end": 72
+    },
+    {
+      "effect": 3,
+      "start": 73,
+      "end": 104
+    },
+    {
+      "effect": "dark",
+      "start": 105,
+      "end": 108
+    },
+    {
+      "effect": 4,
+      "start": 109,
+      "end": 140
+    },
+    {
+      "effect": "dark",
+      "start": 141,
+      "end": 144
+    },
+    {
+      "effect": 5,
+      "start": 145,
+      "end": 193
+    },
+    {
+      "effect": "dark",
+      "start": 194,
+      "end": 197
+    },
+    {
+      "effect": 6,
+      "start": 198,
+      "end": 262
+    },
+    {
+      "effect": "dark",
+      "start": 263,
+      "end": 266
+    },
+    {
+      "effect": 7,
+      "start": 267,
+      "end": 306
+    },
+    {
+      "effect": "dark",
+      "start": 307,
+      "end": 310
+    }
+  ]
+}

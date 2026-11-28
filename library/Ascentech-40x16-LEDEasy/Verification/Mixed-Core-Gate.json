@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "frames": 483,
+  "observed_cycle_seconds": 22.573725099999997,
+  "wrap_times_s": [
+    22.2107697,
+    44.7844948
+  ],
+  "blocks": {
+    "comet": [
+      1,
+      120
+    ],
+    "waterfall": [
+      121,
+      216
+    ],
+    "diagonal": [
+      217,
+      363
+    ],
+    "shimmer": [
+      364,
+      483
+    ]
+  },
+  "distinct_live_patterns_per_block": {
+    "comet": 35,
+    "waterfall": 17,
+    "diagonal": 40,
+    "shimmer": 30
+  },
+  "SHA256": "22a3aa8dbf63753015c6cf9b140d84e77eccd2ac0391bc844ac24e04d3e66fa3"
+}

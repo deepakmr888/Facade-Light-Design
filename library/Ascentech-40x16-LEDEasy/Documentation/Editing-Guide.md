@@ -1,0 +1,18 @@
+# Editing in LEDEasy 6.8.8
+
+Work on a new Save As copy. The original Deepak sources belong to a separate project. These Ascentech YMEs contain editable native frames; persistent, live parameter objects are not established. The Python/PowerShell files are records of native UI operations and direct screenshot analysis, not alternative project encoders or animation renderers.
+
+- **Colours:** Design > Design E > Normal, clear the palette and choose native palette colours or the custom RGB picker. Generate a replacement block. For an existing exact colour, Design's Color Process can replace that colour over an explicit frame range and selected Subarea. Interpolated effects contain many intermediate colours: regenerate their palette instead of assuming one exact-colour replacement recolours every blend.
+- **Speed:** change Design's playback speed control and watch the result. Step changes spatial movement during generation. Measure an actual complete loop after any change; the speed field is not a verified FPS specification.
+- **Brightness:** use dimmer palette entries or custom RGB values and regenerate. This is software colour intensity, not calibrated electrical power, RGBW output or actual strip brightness.
+- **Duration:** native Copy and Paste Insert can repeat whole frame blocks; Paste's Times repeats a copied block. Copy's checked Repeat Time of Every Frame repeats individual frames and changes the motion cadence. They are different operations. Keep a backup, confirm the resulting frame count and measure the reopened playback.
+- **Replace a show segment:** note its inclusive start/end frames, copy the replacement effect's desired native range, delete the old range and Paste Insert at the same starting frame. Recalculate subsequent boundaries and verify all transitions and a complete restart. Use Cover only when the intended frame ranges and geometry are identical.
+- **Mapping:** create a separate base copy in Sculpt. The verified recipe is two native one-way(row) 40x8 sections, top and bottom, top-left, no mirroring. Each section has 320 points. Changes to geometry require regenerating and checking the effects against the new geometry. Do not treat virtual logical ports as an approved hardware wiring plan.
+
+To reproduce a horizontal cycle, use a 40-entry palette (including black padding), moving left/right with horizontal block1 and vertical block1. Generate200 frames and delete the first80 to remove the initial entry transient, leaving120 steady frames. For the rainbow recipe, Gradual Colours8 produces49 colours, not8; generate245 and remove98, leaving147. Changing native action or direction can reset the suggested count: set the requested frame count last and check the result.
+
+Subarea selects inclusive logical cells, allowing separate patterns on each row. Native Cover generation preserves other rows in the verified workflow. Clear Subarea before whole-matrix operations. Sixteen rows provide 16 logical vertical positions. Font changes require a fresh text-generation and clipping check.
+
+Native application screenshots are in `Verification/evidence`. Cell-colour JSON, timing JSON and the strip schedule are derived measurements/documentation. They are not independently rendered preview images, decoded proprietary file structures or controller exports.
+
+Palette-count correction: the current spectrum wave uses Ctrl-generated R/Y/G/C/B/M/R stops with eight interpolations per segment, giving49colours. The built-in rainbow template was also observed to produce193colours. Do not assume the template uses the selected Gradual Colours value; check Total Colours before choosing cycle lengths.

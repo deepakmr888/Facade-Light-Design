@@ -1,0 +1,68 @@
+{
+  "file": "Mixed-Shows/Ascentech-Show-02-Colour-Festival.yme",
+  "frames": 1546,
+  "timeline": [
+    {
+      "name": "effect-05",
+      "file": "Individual-Effects/05-Horizontal-Rainbow-Wave.yme",
+      "start": 1,
+      "end": 294,
+      "repeats": 2
+    },
+    {
+      "name": "dark-transition",
+      "start": 295,
+      "end": 302
+    },
+    {
+      "name": "effect-09",
+      "file": "Individual-Effects/09-Diagonal-Colour-Sweep.yme",
+      "start": 303,
+      "end": 596,
+      "repeats": 2
+    },
+    {
+      "name": "dark-transition",
+      "start": 597,
+      "end": 604
+    },
+    {
+      "name": "effect-04",
+      "file": "Individual-Effects/04-Dual-Opposing-Comets.yme",
+      "start": 605,
+      "end": 844,
+      "repeats": 2
+    },
+    {
+      "name": "dark-transition",
+      "start": 845,
+      "end": 852
+    },
+    {
+      "name": "effect-07",
+      "file": "Individual-Effects/07-Vertical-Waterfall.yme",
+      "start": 853,
+      "end": 1140,
+      "repeats": 3
+    },
+    {
+      "name": "dark-transition",
+      "start": 1141,
+      "end": 1148
+    },
+    {
+      "name": "effect-18",
+      "file": "Individual-Effects/18-Breathing-Full-Matrix-Glow.yme",
+      "start": 1149,
+      "end": 1538,
+      "repeats": 3
+    },
+    {
+      "name": "dark-transition",
+      "start": 1539,
+      "end": 1546
+    }
+  ],
+  "transition": "8native dark frames, no crossfade",
+  "timing": "Await actual uninterrupted recorded cycle measurement"
+}

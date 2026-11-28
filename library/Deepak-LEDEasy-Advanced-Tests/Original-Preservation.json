@@ -1,0 +1,57 @@
+[
+  {
+    "file": "LEDEasy-Text-Library-20261028-140958\\programs\\01-Static-Cyan-White.yme",
+    "SHA256": "c8e98df30c807d81a5e0b12c08c26c8af375aa2fa08e04f1d97a45962142195c",
+    "unchanged": true
+  },
+  {
+    "file": "LEDEasy-Text-Library-20261028-140958\\programs\\02-Right-to-Left-Scrolling.yme",
+    "SHA256": "a7b7f4d596ed5ab30393e4ddfa77bccbc01f8d021e8fcc11e099ff1a826da7bb",
+    "unchanged": true
+  },
+  {
+    "file": "LEDEasy-Text-Library-20261028-140958\\programs\\03-Multicolour-Text.yme",
+    "SHA256": "39e6f31c771f0ed7f9ca5773118fe98f9e63e99cfeeada482d4a1058aa8a61cd",
+    "unchanged": true
+  },
+  {
+    "file": "LEDEasy-Text-Library-20261028-140958\\programs\\04-Fade-In-Out.yme",
+    "SHA256": "8c0738251cd91bd1e5475133dc21cf014d9a05cbadca13bb126c6ce13eace8c3",
+    "unchanged": true
+  },
+  {
+    "file": "LEDEasy-Text-Library-20261028-140958\\programs\\05-Typewriter.yme",
+    "SHA256": "af520432e2e0602463baa0c0287b0b7f81cadb93fbd613a77d0221d042c39949",
+    "unchanged": true
+  },
+  {
+    "file": "LEDEasy-Text-Library-20261028-140958\\programs\\06-Gentle-Neon-Pulse.yme",
+    "SHA256": "9f8a3318bd12895aaf9557d6aa663dd31342e6e14b1600e3ba45a196fe88655c",
+    "unchanged": true
+  },
+  {
+    "file": "LEDEasy-Name-Prototype-20261028\\Deepak-Fixed.yme",
+    "SHA256": "c09c61d220604556767d2cfb79a9eca7c3b302e820e0d14fe6c8d64ca0ec58c0",
+    "unchanged": true
+  },
+  {
+    "file": "LEDEasy-Name-Prototype-20261028\\Deepak-Scroll.yme",
+    "SHA256": "dfa5d1572ad738db747c1fd3586fa45f32efcee5b9f151c6e156d231d5a17b09",
+    "unchanged": true
+  },
+  {
+    "file": "AGENTS.md",
+    "SHA256": "285e1344685e8ecb04914cbea08e37482ba872a165d06f0c3fe949e3f014a18a",
+    "unchanged": true
+  },
+  {
+    "file": "PROJECT_CONTEXT.md",
+    "SHA256": "542819526773bb6cd8f13dd0550b4ccabc84f1bcdee6399f5aa221b870831a24",
+    "unchanged": true
+  },
+  {
+    "file": "TASKS.md",
+    "SHA256": "0dd503080e4cae6c27fdc74b41f55f08cc760d3d3002de1796d4f268a474cca2",
+    "unchanged": true
+  }
+]

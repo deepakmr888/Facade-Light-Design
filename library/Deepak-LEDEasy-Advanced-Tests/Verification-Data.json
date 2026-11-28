@@ -1,0 +1,655 @@
+{
+  "scope": "Analysis of actual LEDEasy screen captures, not proprietary YME decoding",
+  "foreground_pixels": 261,
+  "background_pixels": 1275,
+  "stationary": {
+    "ocean": {
+      "checks": [
+        {
+          "screenshot": "ocean-frame-18.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "000412",
+            "001025",
+            "001428"
+          ]
+        },
+        {
+          "screenshot": "ocean-frame-3.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "00020A",
+            "00081B",
+            "000A1D",
+            "001C2D"
+          ]
+        },
+        {
+          "screenshot": "ocean-frame-32.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "00020A",
+            "00081B",
+            "000A1D",
+            "001C2D"
+          ]
+        },
+        {
+          "screenshot": "ocean-frame-46.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "000412",
+            "001025",
+            "001428"
+          ]
+        },
+        {
+          "screenshot": "ocean-frame-59.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "00020A",
+            "00081B",
+            "000A1D",
+            "001C2D"
+          ]
+        },
+        {
+          "screenshot": "ocean-frame-72.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "000412",
+            "001025",
+            "001428"
+          ]
+        },
+        {
+          "screenshot": "ocean-frame-85.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "00020A",
+            "00081B",
+            "000A1D",
+            "001C2D"
+          ]
+        },
+        {
+          "screenshot": "ocean-frame-98.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "000412",
+            "001025",
+            "001428"
+          ]
+        }
+      ],
+      "distinct_sampled_background_patterns": 8
+    },
+    "gradient": {
+      "checks": [
+        {
+          "screenshot": "gradient-frame-18.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "041A28",
+            "080216",
+            "160528"
+          ]
+        },
+        {
+          "screenshot": "gradient-frame-3.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "03010E",
+            "080C20",
+            "0A122B",
+            "0F0320"
+          ]
+        },
+        {
+          "screenshot": "gradient-frame-32.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "03010E",
+            "080C20",
+            "0A122B",
+            "0F0320"
+          ]
+        },
+        {
+          "screenshot": "gradient-frame-46.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "041A28",
+            "080216",
+            "160528"
+          ]
+        },
+        {
+          "screenshot": "gradient-frame-59.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "03010E",
+            "080C20",
+            "0A122B",
+            "0F0320"
+          ]
+        },
+        {
+          "screenshot": "gradient-frame-72.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "041A28",
+            "080216",
+            "160528"
+          ]
+        },
+        {
+          "screenshot": "gradient-frame-85.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "03010E",
+            "080C20",
+            "0A122B",
+            "0F0320"
+          ]
+        },
+        {
+          "screenshot": "gradient-frame-98.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "041A28",
+            "080216",
+            "160528"
+          ]
+        }
+      ],
+      "distinct_sampled_background_patterns": 8
+    },
+    "sparkle": {
+      "checks": [
+        {
+          "screenshot": "sparkle-frame-30.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "000209",
+            "508296"
+          ]
+        },
+        {
+          "screenshot": "sparkle-frame-5.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "000209",
+            "508296"
+          ]
+        },
+        {
+          "screenshot": "sparkle-frame-55.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "000209",
+            "508296"
+          ]
+        },
+        {
+          "screenshot": "sparkle-frame-80.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "000209",
+            "508296"
+          ]
+        },
+        {
+          "screenshot": "sparkle-frame-98.png",
+          "foreground_identical": true,
+          "illuminated_background_pixels": 1275,
+          "background_RGBs": [
+            "000209",
+            "508296"
+          ]
+        }
+      ],
+      "distinct_sampled_background_patterns": 4
+    }
+  },
+  "recordings": {
+    "test01-final-live": {
+      "capture_count": 154,
+      "elapsed_first_to_last_s": 64.6509478,
+      "wraps": [
+        {
+          "previous_counter": "618",
+          "counter": "8",
+          "elapsed_s": 28.7659058,
+          "image": "068.png"
+        },
+        {
+          "previous_counter": "612",
+          "counter": "2",
+          "elapsed_s": 57.4819472,
+          "image": "136.png"
+        }
+      ],
+      "counter_read_timing": "Immediately after screen capture; may differ by a frame from image"
+    },
+    "ocean-live": {
+      "capture_count": 29,
+      "elapsed_first_to_last_s": 11.8464037,
+      "wraps": [
+        {
+          "previous_counter": "96",
+          "counter": "6",
+          "elapsed_s": 4.2526678,
+          "image": "010.png"
+        },
+        {
+          "previous_counter": "96",
+          "counter": "6",
+          "elapsed_s": 8.9126649,
+          "image": "021.png"
+        }
+      ],
+      "counter_read_timing": "Immediately after screen capture; may differ by a frame from image"
+    },
+    "gradient-live": {
+      "capture_count": 29,
+      "elapsed_first_to_last_s": 11.8133403,
+      "wraps": [
+        {
+          "previous_counter": "96",
+          "counter": "6",
+          "elapsed_s": 4.2185042,
+          "image": "010.png"
+        },
+        {
+          "previous_counter": "95",
+          "counter": "6",
+          "elapsed_s": 8.856696399999999,
+          "image": "021.png"
+        }
+      ],
+      "counter_read_timing": "Immediately after screen capture; may differ by a frame from image"
+    },
+    "sparkle-live": {
+      "capture_count": 29,
+      "elapsed_first_to_last_s": 11.8722556,
+      "wraps": [
+        {
+          "previous_counter": "95",
+          "counter": "5",
+          "elapsed_s": 4.233936,
+          "image": "010.png"
+        },
+        {
+          "previous_counter": "96",
+          "counter": "6",
+          "elapsed_s": 8.9039134,
+          "image": "021.png"
+        }
+      ],
+      "counter_read_timing": "Immediately after screen capture; may differ by a frame from image"
+    },
+    "scroll-background-live": {
+      "capture_count": 59,
+      "elapsed_first_to_last_s": 24.6362237,
+      "wraps": [
+        {
+          "previous_counter": "213",
+          "counter": "3",
+          "elapsed_s": 9.7503061,
+          "image": "023.png"
+        },
+        {
+          "previous_counter": "213",
+          "counter": "3",
+          "elapsed_s": 20.0181149,
+          "image": "047.png"
+        }
+      ],
+      "counter_read_timing": "Immediately after screen capture; may differ by a frame from image"
+    },
+    "foreground-edit-live": {
+      "capture_count": 24,
+      "elapsed_first_to_last_s": 9.7728813,
+      "wraps": [
+        {
+          "previous_counter": "97",
+          "counter": "7",
+          "elapsed_s": 4.2992341,
+          "image": "010.png"
+        },
+        {
+          "previous_counter": "97",
+          "counter": "7",
+          "elapsed_s": 8.946009799999999,
+          "image": "021.png"
+        }
+      ],
+      "counter_read_timing": "Immediately after screen capture; may differ by a frame from image"
+    },
+    "background-dim-live": {
+      "capture_count": 24,
+      "elapsed_first_to_last_s": 9.7354624,
+      "wraps": [
+        {
+          "previous_counter": "96",
+          "counter": "6",
+          "elapsed_s": 4.2408187999999996,
+          "image": "010.png"
+        },
+        {
+          "previous_counter": "96",
+          "counter": "6",
+          "elapsed_s": 8.859268799999999,
+          "image": "021.png"
+        }
+      ],
+      "counter_read_timing": "Immediately after screen capture; may differ by a frame from image"
+    },
+    "premium-live": {
+      "capture_count": 107,
+      "elapsed_first_to_last_s": 44.750141299999996,
+      "wraps": [
+        {
+          "previous_counter": "617",
+          "counter": "7",
+          "elapsed_s": 28.6738507,
+          "image": "068.png"
+        }
+      ],
+      "counter_read_timing": "Immediately after screen capture; may differ by a frame from image"
+    }
+  },
+  "native_file_hashes": {
+    "TEST-01-Automatic-Mixed-Show.yme": "09bcac47832e66c4b4883213b1478b7032d24804079919eb24d7a64eaab21865",
+    "TEST-02A-Text-With-Ocean-Background.yme": "a706c4223882804cd51bb48ce4b9eee3d31adde267d0a134d4f9407e42db5721",
+    "TEST-02B-Text-With-Sparkle-Background.yme": "d7e34be3b72786c7cd29967153d13f478604c5bdc57625a55bbea4362aced5a8",
+    "TEST-02C-Text-With-Gradient-Background.yme": "946d05e882a5156db6ef52b3a7b34b218402a5326f72e3beea15f08bd639fe26",
+    "TEST-02D-Scrolling-Text-With-Ocean-Background.yme": "4ff2dacb7032b7ddcd85b076e7c1d6c0f14da25980f21cda9a08f3a78540b548",
+    "TEST-03-Premium-Combined-Show.yme": "b9a359b50d388d98e7d8f650465cc474a0b3cdf22ce20a97343917a1445c6478"
+  },
+  "preserved_originals": {
+    "LEDEasy-Text-Library-20261028-140958\\programs\\01-Static-Cyan-White.yme": true,
+    "LEDEasy-Text-Library-20261028-140958\\programs\\02-Right-to-Left-Scrolling.yme": true,
+    "LEDEasy-Text-Library-20261028-140958\\programs\\03-Multicolour-Text.yme": true,
+    "LEDEasy-Text-Library-20261028-140958\\programs\\04-Fade-In-Out.yme": true,
+    "LEDEasy-Text-Library-20261028-140958\\programs\\05-Typewriter.yme": true,
+    "LEDEasy-Text-Library-20261028-140958\\programs\\06-Gentle-Neon-Pulse.yme": true,
+    "LEDEasy-Name-Prototype-20261028\\Deepak-Fixed.yme": true,
+    "LEDEasy-Name-Prototype-20261028\\Deepak-Scroll.yme": true,
+    "AGENTS.md": true,
+    "PROJECT_CONTEXT.md": true,
+    "TASKS.md": true
+  },
+  "foreground-edit": [
+    {
+      "screenshot": "foreground-edit-frame-3.png",
+      "background_unchanged": true,
+      "cyan_pixels_recoloured": 115,
+      "white_pixels_retained": 146
+    },
+    {
+      "screenshot": "foreground-edit-frame-32.png",
+      "background_unchanged": true,
+      "cyan_pixels_recoloured": 115,
+      "white_pixels_retained": 146
+    },
+    {
+      "screenshot": "foreground-edit-frame-72.png",
+      "background_unchanged": true,
+      "cyan_pixels_recoloured": 115,
+      "white_pixels_retained": 146
+    }
+  ],
+  "background-dim": [
+    {
+      "screenshot": "background-dim-frame-3.png",
+      "text_unchanged": true,
+      "background_RGB_halved": true
+    },
+    {
+      "screenshot": "background-dim-frame-32.png",
+      "text_unchanged": true,
+      "background_RGB_halved": true
+    },
+    {
+      "screenshot": "background-dim-frame-72.png",
+      "text_unchanged": true,
+      "background_RGB_halved": true
+    }
+  ],
+  "scroll_mask_shifts_left_one_column": true,
+  "scroll_samples": {
+    "scroll-background-frame-145.png": {
+      "text_pixels": 180,
+      "illuminated_nontext_pixels": 1356,
+      "top_left_background_RGB": "001025"
+    },
+    "scroll-background-frame-195.png": {
+      "text_pixels": 66,
+      "illuminated_nontext_pixels": 1470,
+      "top_left_background_RGB": "000412"
+    },
+    "scroll-background-frame-218.png": {
+      "text_pixels": 7,
+      "illuminated_nontext_pixels": 1529,
+      "top_left_background_RGB": "000412"
+    },
+    "scroll-background-frame-25.png": {
+      "text_pixels": 60,
+      "illuminated_nontext_pixels": 1476,
+      "top_left_background_RGB": "00020A"
+    },
+    "scroll-background-frame-75.png": {
+      "text_pixels": 178,
+      "illuminated_nontext_pixels": 1358,
+      "top_left_background_RGB": "000A1D"
+    },
+    "scroll-background-frame-95.png": {
+      "text_pixels": 230,
+      "illuminated_nontext_pixels": 1306,
+      "top_left_background_RGB": "001428"
+    },
+    "scroll-background-frame-96.png": {
+      "text_pixels": 233,
+      "illuminated_nontext_pixels": 1303,
+      "top_left_background_RGB": "001428"
+    },
+    "scroll-background-frame-97.png": {
+      "text_pixels": 235,
+      "illuminated_nontext_pixels": 1301,
+      "top_left_background_RGB": "001428"
+    }
+  },
+  "test01-final_automatic_phases": [
+    {
+      "phase": 1,
+      "captured_samples": 32,
+      "example": "074.png"
+    },
+    {
+      "phase": 2,
+      "captured_samples": 55,
+      "example": "082.png"
+    },
+    {
+      "phase": 3,
+      "captured_samples": 22,
+      "example": "103.png"
+    },
+    {
+      "phase": 4,
+      "captured_samples": 23,
+      "example": "056.png"
+    },
+    {
+      "phase": 5,
+      "captured_samples": 22,
+      "example": "125.png"
+    }
+  ],
+  "premium_automatic_phases": [
+    {
+      "phase": 1,
+      "captured_samples": 21,
+      "example": "068.png"
+    },
+    {
+      "phase": 2,
+      "captured_samples": 48,
+      "example": "079.png"
+    },
+    {
+      "phase": 3,
+      "captured_samples": 16,
+      "example": "042.png"
+    },
+    {
+      "phase": 4,
+      "captured_samples": 11,
+      "example": "051.png"
+    },
+    {
+      "phase": 5,
+      "captured_samples": 11,
+      "example": "062.png"
+    }
+  ],
+  "premium_sample_checks": {
+    "premium-frame-102.png": {
+      "bright_text_pixels": 0,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-125.png": {
+      "bright_text_pixels": 60,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 37
+    },
+    "premium-frame-175.png": {
+      "bright_text_pixels": 177,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 133
+    },
+    "premium-frame-195.png": {
+      "bright_text_pixels": 228,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 141
+    },
+    "premium-frame-245.png": {
+      "bright_text_pixels": 183,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 129
+    },
+    "premium-frame-295.png": {
+      "bright_text_pixels": 69,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 38
+    },
+    "premium-frame-318.png": {
+      "bright_text_pixels": 9,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 9
+    },
+    "premium-frame-322.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-355.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-390.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-418.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-422.png": {
+      "bright_text_pixels": 0,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-450.png": {
+      "bright_text_pixels": 100,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-490.png": {
+      "bright_text_pixels": 229,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-5.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-50.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-518.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-522.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-550.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-575.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-600.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-618.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    },
+    "premium-frame-98.png": {
+      "bright_text_pixels": 261,
+      "nonblack_pixels": 1536,
+      "bright_pixels_outside_fitted_text_mask": 0
+    }
+  }
+}

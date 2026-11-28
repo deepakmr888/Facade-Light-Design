@@ -1,0 +1,17 @@
+{
+  "text": "Ascentech Lightening Solution",
+  "font": "Arial",
+  "size": 9,
+  "width_height_percent": 100,
+  "spacing": 0,
+  "form": "normal",
+  "direction": "left",
+  "native_step_slider": "leftmost, inherited verified Step1 setting",
+  "native_repeat_slider": "leftmost",
+  "colour": "#FF0000",
+  "native_frame_count": 205,
+  "matrix": [40, 16],
+  "observed_lit_rows_zero_based": [3, 13],
+  "source": "Individual-Effects/21-Ascentech-Scrolling-Name.yme",
+  "editability": "Native editable frames. Regenerate through Effect Text to change wording or font. Live persistent text objects are not established."
+}

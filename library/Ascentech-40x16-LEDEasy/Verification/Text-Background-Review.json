@@ -1,0 +1,249 @@
+{
+  "status": "PASS",
+  "date": "2026-10-29",
+  "scope": "Native frame-based coordinated changes. Stepped background/foreground phases, not live reactive layers or continuous per-frame fades.",
+  "effects": {
+    "22": {
+      "file": "Individual-Effects/22-Scrolling-Text-Ocean-Bands.yme",
+      "frames": 205,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "text_mask_and_vertical_clipping": "PASS, sampled against verified source",
+      "changing_background": "PASS",
+      "loop": "PASS",
+      "observed_cycle_s": 9.6698048,
+      "wrap_times_s": [
+        8.9148826,
+        18.5846874
+      ],
+      "background_RGB_values_observed": [
+        [
+          0,
+          2,
+          10
+        ],
+        [
+          0,
+          4,
+          18
+        ],
+        [
+          0,
+          8,
+          27
+        ],
+        [
+          0,
+          10,
+          29
+        ],
+        [
+          0,
+          16,
+          37
+        ],
+        [
+          0,
+          20,
+          40
+        ],
+        [
+          0,
+          28,
+          45
+        ]
+      ],
+      "foreground_RGB_values_observed": [
+        [
+          235,
+          245,
+          255
+        ]
+      ],
+      "SHA256": "5b8d96bbac742c4de98f077add3aecedd9ef2c8af603620a79db116db718f145"
+    },
+    "23": {
+      "file": "Individual-Effects/23-Scrolling-Text-Coordinated-Colours.yme",
+      "frames": 205,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "text_mask_and_vertical_clipping": "PASS, sampled against verified source",
+      "changing_background": "PASS",
+      "loop": "PASS",
+      "observed_cycle_s": 9.640640199999998,
+      "wrap_times_s": [
+        9.0445826,
+        18.6852228
+      ],
+      "background_RGB_values_observed": [
+        [
+          0,
+          4,
+          22
+        ],
+        [
+          0,
+          18,
+          24
+        ],
+        [
+          2,
+          5,
+          24
+        ],
+        [
+          12,
+          2,
+          23
+        ]
+      ],
+      "foreground_RGB_values_observed": [
+        [
+          0,
+          225,
+          240
+        ],
+        [
+          230,
+          125,
+          225
+        ],
+        [
+          235,
+          185,
+          55
+        ],
+        [
+          235,
+          245,
+          255
+        ]
+      ],
+      "SHA256": "48c97b50fd078962a6fc467d5f56391a8abfd198112134a2d2fbbc8ce9e4aecc"
+    },
+    "24": {
+      "file": "Individual-Effects/24-Scrolling-Text-Gentle-Pulse.yme",
+      "frames": 205,
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "text_mask_and_vertical_clipping": "PASS, sampled against verified source",
+      "changing_background": "PASS",
+      "loop": "PASS",
+      "observed_cycle_s": 9.5044019,
+      "wrap_times_s": [
+        8.9251056,
+        18.4295075
+      ],
+      "background_RGB_values_observed": [
+        [
+          0,
+          3,
+          12
+        ],
+        [
+          0,
+          5,
+          16
+        ],
+        [
+          0,
+          7,
+          20
+        ],
+        [
+          0,
+          9,
+          24
+        ],
+        [
+          0,
+          11,
+          28
+        ]
+      ],
+      "foreground_RGB_values_observed": [
+        [
+          0,
+          170,
+          190
+        ],
+        [
+          0,
+          186,
+          206
+        ],
+        [
+          0,
+          202,
+          222
+        ],
+        [
+          0,
+          219,
+          239
+        ],
+        [
+          0,
+          235,
+          255
+        ]
+      ],
+      "SHA256": "578384bbfa15e9dc0b1bc00dfeca750ea3e4b7e4e746538ffc637c2584785bf4"
+    }
+  },
+  "sampler": {
+    "file": "Mixed-Shows/Ascentech-Text-Background-Show-01.yme",
+    "frames": 615,
+    "status": "PASS",
+    "observed_cycle_s": 28.854571999999997,
+    "wrap_times_s": [
+      28.3547764,
+      57.209348399999996
+    ],
+    "blocks": [
+      {
+        "range": [
+          1,
+          205
+        ],
+        "distinct_patterns": 103
+      },
+      {
+        "range": [
+          206,
+          410
+        ],
+        "distinct_patterns": 91
+      },
+      {
+        "range": [
+          411,
+          615
+        ],
+        "distinct_patterns": 80
+      }
+    ],
+    "SHA256": "712487e98f526ae4c1e6675072c5d25274da97851bde75dc545f7905bea4475f",
+    "sample_alignment": [
+      {
+        "show_frame": 40,
+        "source_effect": 22,
+        "source_frame": 39
+      },
+      {
+        "show_frame": 245,
+        "source_effect": 23,
+        "source_frame": 39
+      },
+      {
+        "show_frame": 450,
+        "source_effect": 24,
+        "source_frame": 40
+      }
+    ]
+  },
+  "existing_sources_unchanged": 68
+}

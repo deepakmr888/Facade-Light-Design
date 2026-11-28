@@ -1,0 +1,18 @@
+{
+  "text": "Deepak's AI Workshop",
+  "font": "Arial",
+  "size": 9,
+  "form": "normal",
+  "space": 0,
+  "colour": "#FF0000",
+  "position": 0,
+  "direction": "left",
+  "step": 1,
+  "repeat_count": 1,
+  "scroll_width_percent": 100,
+  "fixed_width_percent": 70,
+  "playback_speed": 25,
+  "native_scroll_timeline_label": 220,
+  "native_fixed_timeline_label": 100,
+  "editing": "YME contains editable native frames; do not assume it retains live text objects. Regenerate changed text through Effect Text. Fixed uses repetition of one fitted native text frame."
+}

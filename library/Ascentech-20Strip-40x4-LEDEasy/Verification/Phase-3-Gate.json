@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "frames": 467,
+  "observed_cycle_seconds": 21.9582548,
+  "wrap_times": [
+    21.3733456,
+    43.3316004
+  ],
+  "automatic_blocks": {
+    "A": [
+      1,
+      120
+    ],
+    "B": [
+      121,
+      200
+    ],
+    "C": [
+      201,
+      347
+    ],
+    "D": [
+      348,
+      467
+    ]
+  },
+  "distinct_captured_patterns": {
+    "A": 37,
+    "B": 6,
+    "C": 34,
+    "D": 33
+  },
+  "scope": "Native saved-file reopen and uninterrupted playback; direct application captures inspected numerically; all four blocks and two automatic restarts observed."
+}

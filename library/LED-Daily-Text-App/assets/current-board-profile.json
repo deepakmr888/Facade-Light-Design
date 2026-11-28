@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "name": "Owner 12x10 WS2811 board - 2026-11-09",
+  "match": {
+    "columns": 12,
+    "rows": 10,
+    "leds_per_node": 6,
+    "colour_type": "RGB",
+    "protocol": "SPI",
+    "chip": "WS2811",
+    "start": "Top right",
+    "serpentine": true,
+    "voltage": 24
+  },
+  "settings": {
+    "output_colour_order": "RBG",
+    "layout_fit": "Board fit",
+    "preview_node_aspect": 9.0
+  },
+  "evidence": "Owner confirms green appears blue and saffron pink/purple in the seven-step tricolour program. Aspect 9 is estimated from video, not a physical measurement.",
+  "migration": "UI applies only when the matching legacy board has no explicit output_colour_order. Source design files are not rewritten. Explicit RGB/RBG choices are respected."
+}

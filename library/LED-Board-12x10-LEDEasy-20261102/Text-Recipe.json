@@ -1,0 +1,15 @@
+{
+  "text": "HELLO",
+  "font": "Arial",
+  "size": 7,
+  "form": "normal",
+  "width_height_percent": 100,
+  "space": 0,
+  "direction": "left",
+  "position": 0,
+  "step": 1,
+  "repeat": 1,
+  "colour": "red",
+  "native_frames": 42,
+  "preview_speed": 10
+}

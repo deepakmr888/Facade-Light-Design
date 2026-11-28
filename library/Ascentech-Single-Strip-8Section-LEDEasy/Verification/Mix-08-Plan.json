@@ -1,0 +1,36 @@
+{
+  "file": "Mixed-Shows/08-Mix-Corporate-Calm.yme",
+  "frames": 205,
+  "timeline": [
+    {
+      "effect": 3,
+      "start": 1,
+      "end": 64
+    },
+    {
+      "effect": "dark",
+      "start": 65,
+      "end": 68
+    },
+    {
+      "effect": 6,
+      "start": 69,
+      "end": 133
+    },
+    {
+      "effect": "dark",
+      "start": 134,
+      "end": 137
+    },
+    {
+      "effect": 4,
+      "start": 138,
+      "end": 201
+    },
+    {
+      "effect": "dark",
+      "start": 202,
+      "end": 205
+    }
+  ]
+}

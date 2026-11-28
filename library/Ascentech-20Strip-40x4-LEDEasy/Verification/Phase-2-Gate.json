@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "effects": {
+    "A": {
+      "file": "Individual-Effects/03-Single-Comet-with-Trail.yme",
+      "name": "core-A-comet",
+      "frames_observed": 120,
+      "loop_wrap_times_s": [
+        5.0601904,
+        10.5443223
+      ],
+      "SHA256": "47460b4627d7ca13a54851d6ae68e23c3206f73e1a7dc3d248feb0e183d4e708",
+      "status": "PASS"
+    },
+    "B": {
+      "file": "Individual-Effects/07-Vertical-Waterfall.yme",
+      "name": "core-B-waterfall",
+      "frames_observed": 80,
+      "loop_wrap_times_s": [
+        3.1006072,
+        6.835248699999999
+      ],
+      "SHA256": "1afe30e09e80414eca6c6f4ad319e66dd921e4ae37ef5a525eeba5a569b5427f",
+      "status": "PASS"
+    },
+    "C": {
+      "file": "Individual-Effects/09-Diagonal-Colour-Sweep.yme",
+      "name": "core-C-diagonal",
+      "frames_observed": 147,
+      "loop_wrap_times_s": [
+        6.3335716,
+        13.2623325
+      ],
+      "SHA256": "f7ccbcf84b460895f11006551ec260b38698cde72252967ae16ec297ea99f393",
+      "status": "PASS"
+    },
+    "D": {
+      "file": "Individual-Effects/13-Gold-White-Luxury-Shimmer.yme",
+      "name": "core-D-shimmer-gold",
+      "frames_observed": 120,
+      "loop_wrap_times_s": [
+        5.0041623,
+        10.6870184
+      ],
+      "SHA256": "735c8409b49ac81816f03bca33be04eb84f17220ff10420414f1a6b358f72c84",
+      "status": "PASS"
+    }
+  },
+  "scope": "Saved/reopened native effects; observed40x4 geometry; read captured cells and uninterrupted native playback. Software only."
+}

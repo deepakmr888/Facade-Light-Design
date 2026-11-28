@@ -1,0 +1,111 @@
+[
+  {
+    "program": "01-Static-Cyan-White.yme",
+    "opened_existing_saved_file": true,
+    "mapping_screenshot": "verify-01-mapping.png",
+    "seek_positions_requested": [
+      1,
+      50,
+      98
+    ],
+    "playback_elapsed_s": 6.046999999999571,
+    "screenshots": "Direct LEDEasy screen captures, not independently generated previews",
+    "inspection_status": "PASS: reopened, Design played, sampled screenshots inspected",
+    "mapping_status": "PASS: 96x16; total1536; ports768+768"
+  },
+  {
+    "program": "02-Right-to-Left-Scrolling.yme",
+    "opened_existing_saved_file": true,
+    "mapping_screenshot": "verify-02-mapping.png",
+    "seek_positions_requested": [
+      25,
+      75,
+      95,
+      96,
+      97,
+      145,
+      195,
+      218
+    ],
+    "playback_elapsed_s": 11.155999999999949,
+    "screenshots": "Direct LEDEasy screen captures, not independently generated previews",
+    "inspection_status": "PASS: reopened, Design played, sampled screenshots inspected",
+    "mapping_status": "PASS: 96x16; total1536; ports768+768"
+  },
+  {
+    "program": "03-Multicolour-Text.yme",
+    "opened_existing_saved_file": true,
+    "mapping_screenshot": "verify-03-mapping.png",
+    "seek_positions_requested": [
+      10,
+      50,
+      80
+    ],
+    "playback_elapsed_s": 6.046999999999571,
+    "screenshots": "Direct LEDEasy screen captures, not independently generated previews",
+    "inspection_status": "PASS: reopened, Design played, sampled screenshots inspected",
+    "mapping_status": "PASS: 96x16; total1536; ports768+768"
+  },
+  {
+    "program": "04-Fade-In-Out.yme",
+    "opened_existing_saved_file": true,
+    "mapping_screenshot": "verify-04-mapping.png",
+    "seek_positions_requested": [
+      1,
+      5,
+      10,
+      19,
+      30,
+      50,
+      80,
+      90,
+      95,
+      98
+    ],
+    "playback_elapsed_s": 6.07799999999952,
+    "screenshots": "Direct LEDEasy screen captures, not independently generated previews",
+    "inspection_status": "PASS: reopened, Design played, sampled screenshots inspected",
+    "mapping_status": "PASS: 96x16; total1536; ports768+768"
+  },
+  {
+    "program": "06-Gentle-Neon-Pulse.yme",
+    "opened_existing_saved_file": true,
+    "mapping_screenshot": "verify-06-mapping.png",
+    "seek_positions_requested": [
+      1,
+      10,
+      25,
+      40,
+      50,
+      70,
+      90,
+      98
+    ],
+    "playback_elapsed_s": 6.030999999999949,
+    "screenshots": "Direct LEDEasy screen captures, not independently generated previews",
+    "inspection_status": "PASS: reopened, Design played, sampled screenshots inspected",
+    "mapping_status": "PASS: 96x16; total1536; ports768+768"
+  },
+  {
+    "program": "05-Typewriter.yme",
+    "opened_existing_saved_file": true,
+    "mapping_screenshot": "verify-05-mapping.png",
+    "seek_positions_requested": [
+      1,
+      10,
+      26,
+      34,
+      38,
+      46,
+      58,
+      70,
+      78,
+      90,
+      98
+    ],
+    "playback_elapsed_s": 6.04700000000048,
+    "screenshots": "Direct LEDEasy screen captures, not independently generated previews",
+    "inspection_status": "PASS: reopened, Design played, sampled screenshots inspected",
+    "mapping_status": "PASS: 96x16; total1536; ports768+768"
+  }
+]

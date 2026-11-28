@@ -1,0 +1,8 @@
+{
+  "steps": [
+    {"frames": 25, "color": "101020"},
+    {"frames": 50, "color": "FFC050", "background": "101020", "direction": "up"},
+    {"frames": 25, "color": "FFC050"},
+    {"frames": 50, "color": "0040A0", "background": "FFC050", "direction": "right"}
+  ]
+}

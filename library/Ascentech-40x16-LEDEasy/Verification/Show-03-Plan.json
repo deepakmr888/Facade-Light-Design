@@ -1,0 +1,68 @@
+{
+  "file": "Mixed-Shows/Ascentech-Show-03-Futuristic.yme",
+  "frames": 1259,
+  "timeline": [
+    {
+      "name": "effect-20",
+      "file": "Individual-Effects/20-Synchronized-Row-Wave.yme",
+      "start": 1,
+      "end": 240,
+      "repeats": 2
+    },
+    {
+      "name": "dark-transition",
+      "start": 241,
+      "end": 248
+    },
+    {
+      "name": "effect-11",
+      "file": "Individual-Effects/11-Centre-Out-Expansion.yme",
+      "start": 249,
+      "end": 488,
+      "repeats": 2
+    },
+    {
+      "name": "dark-transition",
+      "start": 489,
+      "end": 496
+    },
+    {
+      "name": "effect-10",
+      "file": "Individual-Effects/10-Alternating-Row-Chase.yme",
+      "start": 497,
+      "end": 736,
+      "repeats": 2
+    },
+    {
+      "name": "dark-transition",
+      "start": 737,
+      "end": 744
+    },
+    {
+      "name": "effect-09",
+      "file": "Individual-Effects/09-Diagonal-Colour-Sweep.yme",
+      "start": 745,
+      "end": 1038,
+      "repeats": 2
+    },
+    {
+      "name": "dark-transition",
+      "start": 1039,
+      "end": 1046
+    },
+    {
+      "name": "effect-21",
+      "file": "Individual-Effects/21-Ascentech-Scrolling-Name.yme",
+      "start": 1047,
+      "end": 1251,
+      "repeats": 1
+    },
+    {
+      "name": "dark-transition",
+      "start": 1252,
+      "end": 1259
+    }
+  ],
+  "transition": "8native dark frames, no crossfade",
+  "timing": "Await actual uninterrupted recorded cycle measurement"
+}

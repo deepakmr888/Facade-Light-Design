@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "matrix": [
+    40,
+    16
+  ],
+  "pixels": 640,
+  "logical_port_sections": [
+    320,
+    320,
+    0,
+    0
+  ],
+  "native_route": "one-way(row), top-left",
+  "row_scan_all_640_covered_once_per_row": true,
+  "moving_point_columns_seen": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "moving_point_all_40_seen": true,
+  "eight_column_band_all_rows": true,
+  "loop_wrap_times_s": {
+    "diag-rows": [
+      1.7489384,
+      3.8445365999999996,
+      6.0517873,
+      8.3463703,
+      10.5390534
+    ],
+    "diag-point-final": [
+      3.1825284999999996,
+      6.9432775
+    ],
+    "diag-strips": [
+      5.0836321,
+      10.685000299999999
+    ],
+    "text-40x16": [
+      9.0923351,
+      18.4443114
+    ]
+  },
+  "existing_sources_unchanged": 91,
+  "scope": "Native Sculpt counts/placement plus direct Design screenshot masks. Derived numbering, not proprietary-file decoding or hardware validation."
+}

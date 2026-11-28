@@ -1,0 +1,499 @@
+[
+  {
+    "file": "Individual-Effects/21-Ascentech-Scrolling-Name.yme",
+    "name": "text-40x16",
+    "SHA256": "3d834c5faccb3305b264802e5f408f07285439c694310f81084b88950cc55b9f",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      20,
+      40,
+      60,
+      80,
+      100,
+      120,
+      140,
+      160,
+      180
+    ],
+    "uninterrupted_play_seconds_requested": 24.0,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Base-Mapping/Diagnostics-Row-Scan.yme",
+    "name": "diag-rows",
+    "SHA256": "04e42a7827867e24c62c8068d5c122512b89b7fb5363c01babc087a24f2c102b",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      46
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "Pending screenshot/pixel/loop review"
+  },
+  {
+    "file": "Base-Mapping/Diagnostics-Moving-Point.yme",
+    "name": "diag-point",
+    "SHA256": "219b89b12faa27e5ab11e3141736bb2332051075bba86dc6bcdd16f89b68bc61",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      3,
+      20,
+      38
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "Pending screenshot/pixel/loop review"
+  },
+  {
+    "file": "Base-Mapping/Diagnostics-All-On.yme",
+    "name": "diag-all",
+    "SHA256": "a897065cf0c32ae079578bda40107f7e734ea030ba497af58e738a4c2aff35bb",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      1
+    ],
+    "uninterrupted_play_seconds_requested": 3,
+    "inspection": "Pending screenshot/pixel/loop review"
+  },
+  {
+    "file": "Base-Mapping/Diagnostics-Strip-Columns.yme",
+    "name": "diag-strips",
+    "SHA256": "a088253e989b86cdaca3f98de630cebc87898524ede7c3b02b97fa452613a86e",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "Pending screenshot/pixel/loop review"
+  },
+  {
+    "file": "Base-Mapping/Diagnostics-All-On.yme",
+    "name": "diag-all-corrected",
+    "SHA256": "ed197ab648a10778af2b720a3b1a0d0682e898e31f9da9a1ace55fff59791ef6",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      1
+    ],
+    "uninterrupted_play_seconds_requested": 3,
+    "inspection": "Pending screenshot/pixel/loop review"
+  },
+  {
+    "file": "Base-Mapping/Diagnostics-Moving-Point.yme",
+    "name": "diag-point-final",
+    "SHA256": "6abc86a8c38736b150755e81105c455c5bdf195aaad760d2e26eaf5fdd8c8f19",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      41
+    ],
+    "uninterrupted_play_seconds_requested": 10,
+    "inspection": "Pending screenshot/pixel/loop review"
+  },
+  {
+    "file": "Individual-Effects/03-Single-Comet-with-Trail.yme",
+    "name": "effect-03",
+    "SHA256": "370c2522ca805e9a3dd40b4064f342cf6f5115f7e9c7de8e287bf1bc744d3819",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/07-Vertical-Waterfall.yme",
+    "name": "effect-07",
+    "SHA256": "5c4aafab0564cb3ecb4c7a8e4478c86a04fa0f4e6f4756677fc189959d186016",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      94
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/09-Diagonal-Colour-Sweep.yme",
+    "name": "effect-09",
+    "SHA256": "0a4ed64cb09d9a4450da7f52fd5348a2b4ddd0bf60fb50470f16868653c9a1c7",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      145
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/13-Gold-White-Luxury-Shimmer.yme",
+    "name": "effect-13",
+    "SHA256": "0e81344a5e0ea660563969c7edb4beabcc6c7e60dc1399d527847f195a3872b9",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Mixed-Shows/Ascentech-Mixed-Show-01.yme",
+    "name": "mixed-core",
+    "SHA256": "22a3aa8dbf63753015c6cf9b140d84e77eccd2ac0391bc844ac24e04d3e66fa3",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      60,
+      160,
+      280,
+      420
+    ],
+    "uninterrupted_play_seconds_requested": 49,
+    "inspection": "PASS: four distinct automatic frame blocks and two restarts; actual recorded cycle in target range"
+  },
+  {
+    "file": "Individual-Effects/18-Breathing-Full-Matrix-Glow.yme",
+    "name": "effect-18",
+    "SHA256": "1078434735e61be545e85299108aec2facb3e935371627ce687e555ba60bba87",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      128
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/19-Checkerboard-Colour-Shift.yme",
+    "name": "effect-19",
+    "SHA256": "641341e3344cadc1dda4579ec8d05838bce78d35839a7a90ad819d1a1adac571",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PARTIAL"
+  },
+  {
+    "file": "Individual-Effects/16-Sparkle-Twinkle.yme",
+    "name": "effect-16",
+    "SHA256": "4f46ffe17267d7c0b38eee7d64f75b543039f0128319e2d06b9dc59d2d2493af",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/11-Centre-Out-Expansion.yme",
+    "name": "effect-11",
+    "SHA256": "b88910ab70b5087e5e9a92c194e51c84f80a1c04d86e25e5cc240285b5fc72dc",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/12-Outside-In-Convergence.yme",
+    "name": "effect-12",
+    "SHA256": "d30570a6717237948d71f35707f4fb6fc7583feb323e9cb95bfd2afb4358cfd9",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/20-Synchronized-Row-Wave.yme",
+    "name": "effect-20",
+    "SHA256": "4b337d1c9c8b85931895c1623d0a5c80e6b8b8e15c1ea7879fea55d8359d2c54",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PARTIAL"
+  },
+  {
+    "file": "Individual-Effects/01-Left-to-Right-Chase.yme",
+    "name": "effect-01",
+    "SHA256": "ce47e433e6d45b7bf3fff74568eb9f5b08fb4fab3894eb27bd745f5af5bb7310",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/02-Right-to-Left-Chase.yme",
+    "name": "effect-02",
+    "SHA256": "9b4362923b12f9c16f0855d4d70236df8a50ed2cfd2d28c12ad829e7bac25619",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/04-Dual-Opposing-Comets.yme",
+    "name": "effect-04",
+    "SHA256": "7e24ba635df3c5cdcb61ec14a21cb65bebeb759f3de40437091dbe6949b32fcb",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/05-Horizontal-Rainbow-Wave.yme",
+    "name": "effect-05",
+    "SHA256": "9d32ba5ed54adc81040812fc9b25ab28059fd5a1863e2f79a1e54065c21a604d",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      145
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/06-Blue-Ocean-Flow.yme",
+    "name": "effect-06",
+    "SHA256": "c005def85dceca92b85378f8e442b462815f80ee7ef6d5c4f04681d04bc1d45c",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/08-Reverse-Vertical-Waterfall.yme",
+    "name": "effect-08",
+    "SHA256": "5cb47834b17da1a9b549b1b26664ed24c20bc45571e53cd6f47725901e5d62aa",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      94
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/10-Alternating-Row-Chase.yme",
+    "name": "effect-10",
+    "SHA256": "ffd475397ab9c5d1985c2a44a34b04a9a942b1ac032a5be8fda04d57c77b7b37",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/14-Corporate-Cyan-Green-Flow.yme",
+    "name": "effect-14",
+    "SHA256": "f6c04fd2b1c7691da2d4bee1f53037e44621c8b6f0895f97c91086a502daa920",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/15-Gentle-Neon-Pulse.yme",
+    "name": "effect-15",
+    "SHA256": "84f4d182fb54b76c2a1b81c9aaab144cc6b613f00c123489a5e4c2af593e3760",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      128
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Individual-Effects/17-Moving-Colour-Blocks.yme",
+    "name": "effect-17",
+    "SHA256": "19fbb41ae9f0e35bcfc376774567a005567dc46bee0262f5c6304bfa1b328f1d",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      40,
+      118
+    ],
+    "uninterrupted_play_seconds_requested": 12,
+    "inspection": "PASS: native reopened playback, mapping inherited from unchanged verified base, motion samples and automatic loop; style PASS"
+  },
+  {
+    "file": "Mixed-Shows/Ascentech-Show-01-Corporate-Premium.yme",
+    "name": "show-01",
+    "SHA256": "8b6bb25860478a288bb0cd2d7766e21b5d9e6aa40190672f53a57e25812686c5",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      41,
+      289,
+      537,
+      675,
+      923
+    ],
+    "uninterrupted_play_seconds_requested": 115,
+    "inspection": "PASS: reopened single native YME; uninterrupted five-effect playback; all block ranges observed; automatic restart; actual duration in target range"
+  },
+  {
+    "file": "Mixed-Shows/Ascentech-Show-02-Colour-Festival.yme",
+    "name": "show-02",
+    "SHA256": "14cfee4b0608b3a504a25ebe7d2e70b50c23ba0fd96271be7b4c84aafc7dcd07",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      41,
+      343,
+      645,
+      893,
+      1189
+    ],
+    "uninterrupted_play_seconds_requested": 145,
+    "inspection": "PASS: reopened single native YME; uninterrupted five-effect playback; all block ranges observed; automatic restart; actual duration in target range"
+  },
+  {
+    "file": "Mixed-Shows/Ascentech-Show-03-Futuristic.yme",
+    "name": "show-03",
+    "SHA256": "673f6734258172e8203be9faf9c73e9ab8fac51f65a1409b1e057bd91cee892b",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      41,
+      289,
+      537,
+      785,
+      1087
+    ],
+    "uninterrupted_play_seconds_requested": 125,
+    "inspection": "PASS: reopened single native YME; uninterrupted five-effect playback; all block ranges observed; automatic restart; actual duration in target range"
+  },
+  {
+    "file": "Individual-Effects/22-Scrolling-Text-Ocean-Bands.yme",
+    "name": "text-bg-22",
+    "SHA256": "5b8d96bbac742c4de98f077add3aecedd9ef2c8af603620a79db116db718f145",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      40,
+      100,
+      160
+    ],
+    "uninterrupted_play_seconds_requested": 24,
+    "inspection": "PASS: native saved-file reopen/playback/loop; unchanged glyph masks at40/100/160; changing dim backgrounds; foreground contrast retained"
+  },
+  {
+    "file": "Individual-Effects/23-Scrolling-Text-Coordinated-Colours.yme",
+    "name": "text-bg-23",
+    "SHA256": "48c97b50fd078962a6fc467d5f56391a8abfd198112134a2d2fbbc8ce9e4aecc",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      40,
+      100,
+      160
+    ],
+    "uninterrupted_play_seconds_requested": 24,
+    "inspection": "PASS: native saved-file reopen/playback/loop; unchanged glyph masks at40/100/160; changing dim backgrounds; foreground contrast retained"
+  },
+  {
+    "file": "Individual-Effects/24-Scrolling-Text-Gentle-Pulse.yme",
+    "name": "text-bg-24",
+    "SHA256": "578384bbfa15e9dc0b1bc00dfeca750ea3e4b7e4e746538ffc637c2584785bf4",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      40,
+      100,
+      160
+    ],
+    "uninterrupted_play_seconds_requested": 24,
+    "inspection": "PASS: native saved-file reopen/playback/loop; unchanged glyph masks at40/100/160; changing dim backgrounds; foreground contrast retained"
+  },
+  {
+    "file": "Mixed-Shows/Ascentech-Text-Background-Show-01.yme",
+    "name": "text-bg-show",
+    "SHA256": "712487e98f526ae4c1e6675072c5d25274da97851bde75dc545f7905bea4475f",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      40,
+      245,
+      450
+    ],
+    "uninterrupted_play_seconds_requested": 64,
+    "inspection": "PASS: one615-frame native timeline, three automatic text/background blocks, two recorded restarts"
+  }
+]

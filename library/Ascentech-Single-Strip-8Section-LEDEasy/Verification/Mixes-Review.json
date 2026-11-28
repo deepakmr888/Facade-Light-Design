@@ -1,0 +1,291 @@
+{
+  "status": "PASS",
+  "designs": {
+    "8": {
+      "file": "Mixed-Shows/08-Mix-Corporate-Calm.yme",
+      "status": "PASS",
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "observed_cycle_s": 22.288802,
+      "wrap_times_s": [
+        21.8554876,
+        44.1442896
+      ],
+      "frames": 205,
+      "blocks": [
+        {
+          "block": {
+            "effect": 3,
+            "start": 1,
+            "end": 64
+          },
+          "captured_samples": 139,
+          "distinct_patterns": 8
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 65,
+            "end": 68
+          },
+          "captured_samples": 7,
+          "distinct_patterns": 2
+        },
+        {
+          "block": {
+            "effect": 6,
+            "start": 69,
+            "end": 133
+          },
+          "captured_samples": 115,
+          "distinct_patterns": 35
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 134,
+            "end": 137
+          },
+          "captured_samples": 8,
+          "distinct_patterns": 2
+        },
+        {
+          "block": {
+            "effect": 4,
+            "start": 138,
+            "end": 201
+          },
+          "captured_samples": 112,
+          "distinct_patterns": 5
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 202,
+            "end": 205
+          },
+          "captured_samples": 7,
+          "distinct_patterns": 2
+        }
+      ],
+      "SHA256": "b53a93e165ab8a54901f96bc617333636cf8eaaa3a38a098423af5d9a5247085"
+    },
+    "9": {
+      "file": "Mixed-Shows/09-Mix-Colour-Play.yme",
+      "status": "PASS",
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "observed_cycle_s": 27.680713399999995,
+      "wrap_times_s": [
+        27.2739197,
+        54.954633099999995
+      ],
+      "frames": 254,
+      "blocks": [
+        {
+          "block": {
+            "effect": 5,
+            "start": 1,
+            "end": 98
+          },
+          "captured_samples": 193,
+          "distinct_patterns": 49
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 99,
+            "end": 102
+          },
+          "captured_samples": 6,
+          "distinct_patterns": 2
+        },
+        {
+          "block": {
+            "effect": 2,
+            "start": 103,
+            "end": 166
+          },
+          "captured_samples": 114,
+          "distinct_patterns": 9
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 167,
+            "end": 170
+          },
+          "captured_samples": 8,
+          "distinct_patterns": 2
+        },
+        {
+          "block": {
+            "effect": 7,
+            "start": 171,
+            "end": 250
+          },
+          "captured_samples": 141,
+          "distinct_patterns": 31
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 251,
+            "end": 254
+          },
+          "captured_samples": 7,
+          "distinct_patterns": 2
+        }
+      ],
+      "SHA256": "57e4c0f3d52dc594e2b57fbbe854a6d7feccb2ba56bbcd602a3a903d8a4ded42"
+    },
+    "10": {
+      "file": "Mixed-Shows/10-Mix-All-Seven-Demo.yme",
+      "status": "PASS",
+      "reopen": "PASS",
+      "playback": "PASS",
+      "mapping": "PASS",
+      "loop": "PASS",
+      "observed_cycle_s": 33.87791059999999,
+      "wrap_times_s": [
+        33.3631637,
+        67.2410743
+      ],
+      "frames": 310,
+      "blocks": [
+        {
+          "block": {
+            "effect": 1,
+            "start": 1,
+            "end": 32
+          },
+          "captured_samples": 74,
+          "distinct_patterns": 8
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 33,
+            "end": 36
+          },
+          "captured_samples": 7,
+          "distinct_patterns": 3
+        },
+        {
+          "block": {
+            "effect": 2,
+            "start": 37,
+            "end": 68
+          },
+          "captured_samples": 57,
+          "distinct_patterns": 9
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 69,
+            "end": 72
+          },
+          "captured_samples": 7,
+          "distinct_patterns": 2
+        },
+        {
+          "block": {
+            "effect": 3,
+            "start": 73,
+            "end": 104
+          },
+          "captured_samples": 58,
+          "distinct_patterns": 9
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 105,
+            "end": 108
+          },
+          "captured_samples": 6,
+          "distinct_patterns": 2
+        },
+        {
+          "block": {
+            "effect": 4,
+            "start": 109,
+            "end": 140
+          },
+          "captured_samples": 56,
+          "distinct_patterns": 5
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 141,
+            "end": 144
+          },
+          "captured_samples": 8,
+          "distinct_patterns": 3
+        },
+        {
+          "block": {
+            "effect": 5,
+            "start": 145,
+            "end": 193
+          },
+          "captured_samples": 87,
+          "distinct_patterns": 49
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 194,
+            "end": 197
+          },
+          "captured_samples": 7,
+          "distinct_patterns": 2
+        },
+        {
+          "block": {
+            "effect": 6,
+            "start": 198,
+            "end": 262
+          },
+          "captured_samples": 115,
+          "distinct_patterns": 35
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 263,
+            "end": 266
+          },
+          "captured_samples": 7,
+          "distinct_patterns": 2
+        },
+        {
+          "block": {
+            "effect": 7,
+            "start": 267,
+            "end": 306
+          },
+          "captured_samples": 71,
+          "distinct_patterns": 18
+        },
+        {
+          "block": {
+            "effect": "dark",
+            "start": 307,
+            "end": 310
+          },
+          "captured_samples": 7,
+          "distinct_patterns": 3
+        }
+      ],
+      "SHA256": "4d7ec73ce4f60daad0646846b47a8ec05e7f9a7504cd8a100209ba76b7c3c818"
+    }
+  },
+  "previous_native_sources_unchanged": 165
+}

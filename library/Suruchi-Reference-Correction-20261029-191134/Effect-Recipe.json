@@ -1,0 +1,14 @@
+{
+  "fps": 25,
+  "method": "Per-run spatial RGB curves fitted to observed motion; temporal dark-floor rejection; unreliable nodes interpolated; outline colours coherent per run",
+  "independent_W": false,
+  "brightness_gain": 1.0,
+  "spatial_error_tolerance_RGB": 14,
+  "motion_curves": "deliverables/*-motion-model.jsonl",
+  "editing": "Knots are [normalised distance,R,G,B]. Edit positions to change head width/tail length, RGB to change colour; edit frame/time for delays. Recompile and import new media; these are not native live effect layers.",
+  "geometry_changes": [
+    "Remove the false balcony gap from left-hand continuous runs",
+    "Use perspective-specific fascia interruptions on remaining verticals",
+    "3-image-pixel grid instead of4; retain concealed line behind foreground flag"
+  ]
+}

@@ -1,0 +1,4567 @@
+﻿[
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-frame-3.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-frame-32.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-frame-72.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-sculpt.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "colour-process-tabs.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "copy-dialog.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "copy-only-result.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "copy-paste-inspect.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-1.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-124.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-126.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-220.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-270.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-344.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-346.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-395.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-445.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-446.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-475.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-520.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-545.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-546.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-595.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "correct01-640.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "cover-options.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "design-effect-controls.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-frame-3.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-frame-32.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-frame-72.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-sculpt.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-frame-18.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-frame-3.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-frame-32.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-frame-46.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-frame-59.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-frame-72.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-frame-85.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-frame-98.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-sculpt-final.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-sculpt.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "native-bg-only.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "native-bg-setup.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "native-cover-text-result.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "native-mask-dialog.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "native-mask-result.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "native-mask-then-design-result.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "native-menu.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "native-time-list-add.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "native-time-list.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-frame-18.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-frame-3.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-frame-32.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-frame-46.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-frame-59.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-frame-72.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-frame-85.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-frame-98.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-reopened.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-sculpt-final.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-sculpt-verified.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-sculpt.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "paste-dialog.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-final-review.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-102.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-125.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-175.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-195.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-245.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-295.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-318.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-322.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-355.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-390.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-418.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-422.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-450.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-490.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-5.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-50.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-518.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-522.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-550.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-575.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-600.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-618.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-frame-98.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-sculpt-final.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-sculpt-verified.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-sculpt.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scene-controls.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-frame-145.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-frame-195.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-frame-218.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-frame-25.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-frame-75.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-frame-95.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-frame-96.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-frame-97.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-sculpt-final.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-sculpt.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-frame-30.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-frame-5.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-frame-55.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-frame-80.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-frame-98.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-sculpt-final.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-sculpt-verified.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-sculpt.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "subarea-native-options.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-124.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-127.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-220.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-270.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-344.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-347.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-395.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-444.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-447.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-475.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-50.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-520.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-544.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-547.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-595.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-frame-640.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-sculpt.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-102.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-195.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-245.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-318.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-322.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-355.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-390.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-418.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-422.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-450.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-490.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-50.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-518.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-522.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-575.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-618.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-frame-98.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-sculpt-final.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-sculpt.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-reopened-static.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-sculpt.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-124.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-125.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-126.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-224.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-225.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-226.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-344.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-345.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-346.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-444.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-445.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-446.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-544.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-545.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-546.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-644.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-645.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-646.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-700.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-seek-740.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "version-current.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\000.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\001.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\002.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\003.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\004.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\005.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\006.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\007.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\008.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\009.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\010.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\011.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\012.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\013.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\014.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\015.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\016.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\017.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\018.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\019.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\020.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\021.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\022.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "background-dim-live\\023.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\000.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\001.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\002.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\003.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\004.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\005.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\006.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\007.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\008.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\009.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\010.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\011.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\012.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\013.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\014.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\015.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\016.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\017.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\018.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\019.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\020.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\021.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\022.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "foreground-edit-live\\023.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\000.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\001.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\002.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\003.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\004.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\005.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\006.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\007.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\008.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\009.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\010.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\011.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\012.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\013.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\014.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\015.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\016.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\017.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\018.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\019.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\020.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\021.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\022.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\023.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\024.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\025.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\026.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\027.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "gradient-live\\028.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\000.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\001.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\002.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\003.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\004.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\005.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\006.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\007.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\008.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\009.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\010.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\011.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\012.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\013.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\014.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\015.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\016.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\017.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\018.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\019.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\020.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\021.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\022.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\023.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\024.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\025.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\026.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\027.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "ocean-live\\028.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\000.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\001.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\002.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\003.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\004.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\005.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\006.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\007.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\008.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\009.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\010.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\011.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\012.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\013.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\014.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\015.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\016.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\017.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\018.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\019.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\020.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\021.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\022.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\023.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\024.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\025.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\026.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\027.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\028.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\029.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\030.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\031.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\032.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\033.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\034.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\035.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\036.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\037.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\038.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\039.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\040.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\041.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\042.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\043.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\044.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\045.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\046.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\047.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\048.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\049.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\050.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\051.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\052.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\053.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\054.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\055.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\056.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\057.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\058.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\059.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\060.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\061.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\062.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\063.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\064.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\065.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\066.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\067.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\068.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\069.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\070.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\071.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\072.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\073.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\074.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\075.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\076.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\077.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\078.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\079.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\080.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\081.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\082.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\083.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\084.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\085.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\086.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\087.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\088.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\089.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\090.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\091.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\092.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\093.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\094.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\095.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\096.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\097.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\098.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\099.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\100.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\101.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\102.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\103.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\104.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\105.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "premium-live\\106.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\000.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\001.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\002.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\003.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\004.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\005.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\006.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\007.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\008.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\009.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\010.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\011.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\012.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\013.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\014.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\015.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\016.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\017.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\018.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\019.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\020.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\021.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\022.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\023.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\024.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\025.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\026.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\027.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\028.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\029.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\030.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\031.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\032.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\033.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\034.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\035.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\036.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\037.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\038.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\039.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\040.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\041.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\042.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\043.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\044.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\045.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\046.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\047.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\048.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\049.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\050.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\051.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\052.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\053.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\054.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\055.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\056.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\057.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "scroll-background-live\\058.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\000.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\001.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\002.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\003.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\004.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\005.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\006.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\007.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\008.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\009.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\010.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\011.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\012.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\013.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\014.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\015.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\016.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\017.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\018.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\019.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\020.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\021.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\022.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\023.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\024.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\025.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\026.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\027.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "sparkle-live\\028.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\000.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\001.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\002.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\003.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\004.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\005.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\006.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\007.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\008.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\009.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\010.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\011.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\012.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\013.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\014.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\015.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\016.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\017.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\018.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\019.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\020.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\021.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\022.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\023.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\024.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\025.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\026.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\027.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\028.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\029.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\030.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\031.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\032.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\033.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\034.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\035.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\036.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\037.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\038.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\039.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\040.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\041.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\042.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\043.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\044.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\045.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\046.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\047.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\048.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\049.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\050.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\051.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\052.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\053.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\054.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\055.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\056.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\057.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\058.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\059.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\060.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\061.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\062.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\063.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\064.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\065.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\066.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\067.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\068.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\069.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\070.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\071.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\072.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\073.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\074.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\075.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\076.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\077.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\078.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\079.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\080.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\081.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\082.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\083.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\084.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\085.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\086.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\087.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\088.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\089.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\090.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\091.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\092.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\093.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\094.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\095.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\096.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\097.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\098.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\099.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\100.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\101.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\102.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\103.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\104.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\105.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-clean-live\\106.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\000.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\001.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\002.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\003.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\004.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\005.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\006.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\007.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\008.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\009.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\010.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\011.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\012.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\013.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\014.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\015.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\016.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\017.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\018.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\019.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\020.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\021.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\022.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\023.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\024.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\025.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\026.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\027.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\028.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\029.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\030.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\031.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\032.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\033.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\034.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\035.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\036.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\037.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\038.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\039.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\040.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\041.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\042.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\043.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\044.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\045.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\046.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\047.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\048.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\049.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\050.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\051.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\052.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\053.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\054.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\055.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\056.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\057.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\058.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\059.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\060.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\061.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\062.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\063.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\064.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\065.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\066.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\067.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\068.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\069.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\070.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\071.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\072.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\073.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\074.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\075.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\076.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\077.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\078.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\079.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\080.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\081.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\082.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\083.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\084.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\085.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\086.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\087.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\088.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\089.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\090.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\091.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\092.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\093.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\094.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\095.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\096.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\097.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\098.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\099.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\100.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\101.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\102.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\103.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\104.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\105.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\106.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\107.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\108.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\109.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\110.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\111.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\112.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\113.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\114.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\115.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\116.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\117.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\118.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\119.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\120.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\121.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\122.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\123.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\124.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\125.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\126.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\127.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\128.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\129.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\130.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\131.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\132.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\133.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\134.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\135.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\136.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\137.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\138.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\139.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\140.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\141.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\142.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\143.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\144.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\145.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\146.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\147.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\148.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\149.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\150.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\151.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\152.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-live\\153.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\000.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\001.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\002.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\003.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\004.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\005.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\006.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\007.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\008.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\009.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\010.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\011.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\012.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\013.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\014.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\015.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\016.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\017.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\018.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\019.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\020.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\021.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\022.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\023.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\024.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\025.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\026.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\027.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\028.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\029.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\030.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\031.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\032.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\033.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\034.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\035.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\036.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\037.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\038.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\039.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\040.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\041.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\042.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\043.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\044.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\045.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\046.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\047.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\048.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\049.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\050.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\051.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\052.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\053.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\054.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\055.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\056.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\057.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\058.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\059.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\060.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\061.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\062.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\063.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\064.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\065.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\066.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\067.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\068.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\069.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\070.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\071.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\072.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\073.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\074.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\075.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\076.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\077.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\078.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\079.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\080.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\081.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\082.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\083.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\084.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\085.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\086.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\087.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\088.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\089.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\090.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\091.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\092.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\093.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\094.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\095.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\096.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\097.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\098.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\099.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\100.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\101.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\102.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\103.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\104.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\105.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-final-uninterrupted\\106.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\000.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\001.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\002.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\003.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\004.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\005.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\006.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\007.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\008.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\009.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\010.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\011.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\012.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\013.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\014.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\015.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\016.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\017.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\018.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\019.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\020.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\021.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\022.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\023.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\024.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\025.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\026.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\027.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\028.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\029.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\030.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\031.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\032.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\033.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\034.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\035.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\036.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\037.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\038.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\039.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\040.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\041.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\042.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\043.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\044.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\045.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\046.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\047.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\048.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\049.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\050.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\051.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\052.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\053.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\054.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\055.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\056.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\057.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\058.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\059.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\060.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\061.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\062.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\063.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\064.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\065.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\066.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\067.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\068.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\069.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\070.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\071.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\072.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\073.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\074.png",
+        "sourceNonOpaquePixels":  0
+    },
+    {
+        "RGBPreservedExactly":  true,
+        "file":  "test01-uninterrupted\\075.png",
+        "sourceNonOpaquePixels":  0
+    }
+]

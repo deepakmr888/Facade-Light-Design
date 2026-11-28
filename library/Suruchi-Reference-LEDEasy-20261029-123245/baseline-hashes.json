@@ -1,0 +1,27 @@
+[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "285E1344685E8ECB04914CBEA08E37482BA872A165D06F0C3FE949E3F014A18A",
+        "Path":  "C:\\Users\\admin\\Desktop\\xLights Designs\\Suruchi-Reference-LEDEasy-20261029-123245\\baseline\\AGENTS.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "EB592A382946DB613B4D41502ACB04ED79E4E09B4523763EFCDFCFF84A568778",
+        "Path":  "C:\\Users\\admin\\Desktop\\xLights Designs\\Suruchi-Reference-LEDEasy-20261029-123245\\baseline\\LEDEasy.col"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "960BBC0374A42BD3492924A82E750C232E5890F202B3CDB5DAF3979D76979D7C",
+        "Path":  "C:\\Users\\admin\\Desktop\\xLights Designs\\Suruchi-Reference-LEDEasy-20261029-123245\\baseline\\LEDEasy.ini"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9FAF6A2DFAD2958E4911D6315FFA8220EF15526386E1AFB50156D50135FEC9F2",
+        "Path":  "C:\\Users\\admin\\Desktop\\xLights Designs\\Suruchi-Reference-LEDEasy-20261029-123245\\baseline\\PROJECT_CONTEXT.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "302D2BBCF51B55C5A4C540CDFB379938615939E334CC6F609098A24DF948F3E0",
+        "Path":  "C:\\Users\\admin\\Desktop\\xLights Designs\\Suruchi-Reference-LEDEasy-20261029-123245\\baseline\\TASKS.md"
+    }
+]

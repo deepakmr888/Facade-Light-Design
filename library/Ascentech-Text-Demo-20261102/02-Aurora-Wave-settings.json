@@ -1,0 +1,14 @@
+{
+  "text": "ASCENTECH LIGHTNING SOLUTION",
+  "colour": "#ffd54f",
+  "pattern": "Wave glide",
+  "background": "Animated with pattern",
+  "background_colour": "#154d39",
+  "speed": 14,
+  "uppercase": true,
+  "width": 12,
+  "height": 10,
+  "start": "top-right",
+  "route": "row-serpentine",
+  "font": "5x7 pixel"
+}

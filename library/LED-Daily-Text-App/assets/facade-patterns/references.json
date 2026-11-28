@@ -1,0 +1,369 @@
+{
+  "version": 1,
+  "references": [
+    {
+      "id": "rashtrapati",
+      "project": "Rashtrapati Bhavan",
+      "location": "New Delhi, India",
+      "source_url": "https://www.signify.com/en-in/our-company/news/press-release-archive/2018/20180129-philips-lighting-creates-a-new-sparkle-for-rashtrapati-bhavan-in-new-delhi",
+      "media_url": "https://www.signify.com/b-dam/b2b-li/en_AA/company/news/news/2018/20180129-philips-lighting-creates-a-new-sparkle-for-rashtrapati-bhavan-in-new-delhi/rashtrapati-bhavan-mh-thumbnail.jpg",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "dome",
+        "chattris",
+        "columns",
+        "roof cornice"
+      ],
+      "visible_colours": [
+        "saffron",
+        "white",
+        "green",
+        "warm gold"
+      ],
+      "animation_evidence": "Vendor documents programmable national/festival themes. Inspected photo shows tricolour dome and warm facade; it does not establish a flag-wave animation.",
+      "scope": "Exterior facade",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "High for documented static appearance; exact motion unverified",
+      "photograph_inspected": true,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "modhera",
+      "project": "Sun Temple, Modhera",
+      "location": "Gujarat, India",
+      "source_url": "https://www.ildlimited.com/portfolio/sun-temple-modhera/",
+      "media_url": "https://www.ildlimited.com/wp-content/uploads/2023/11/2-1300x768-1300x867.jpg",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "assembly hall",
+        "shrine",
+        "shikhara",
+        "kund steps"
+      ],
+      "visible_colours": [
+        "warm amber / 2200K documented"
+      ],
+      "animation_evidence": "Architect documents warm grazing and spot accents. Inspected photo shows warm temple/step lighting. No animated cascade or breathing is evidenced.",
+      "scope": "Exterior facade",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "High for documented static appearance; exact motion unverified",
+      "photograph_inspected": true,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "gateway",
+      "project": "Gateway of India",
+      "location": "Mumbai, India",
+      "source_url": "https://www.colorkinetics.com/global/showcase/gateway-india",
+      "media_url": "https://www.colorkinetics.com/global/showcase/gateway-india",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "central arch",
+        "towers",
+        "stone facade"
+      ],
+      "visible_colours": [
+        "multicolour capability documented; photo palette not inspected"
+      ],
+      "animation_evidence": "Vendor documents multicolour architectural illumination. No particular reveal/sweep trajectory is established.",
+      "scope": "Exterior facade",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "Medium for described lighting capability; exact visual sequence unverified",
+      "photograph_inspected": false,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "marcopolo",
+      "project": "Marco Polo Ortigas Manila",
+      "location": "Manila, Philippines",
+      "source_url": "https://www.tpk-led.com/projects/marco-polo-ortigas-manila/",
+      "media_url": "https://static.tpk-led.com/images/website/tpk-led/projects/Marco_Polo_Ortigas_Manila_%28Manila%2C_Philippines%29/Marco_Polo_Ortigas_Manila_%28Manila_Philippines%29_01.png",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "vertical strips",
+        "crown",
+        "podium"
+      ],
+      "visible_colours": [
+        "purple",
+        "magenta",
+        "warm window light"
+      ],
+      "animation_evidence": "Supplier describes colour transitions on vertical strips. Inspected photograph confirms purple strips/crown, not a specific shimmer.",
+      "scope": "Exterior facade",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "High for documented static appearance; exact motion unverified",
+      "photograph_inspected": true,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "vue",
+      "project": "VUE Restaurant",
+      "location": "OUE Bayfront, Singapore",
+      "source_url": "https://www.colorkinetics.com/global/showcase/vue",
+      "media_url": "https://www.colorkinetics.com/b-dam/color-kinetics/showcases/vue/vue4-s.jpg",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "curved ceiling",
+        "coves",
+        "dining perimeter"
+      ],
+      "visible_colours": [
+        "violet",
+        "pink",
+        "blue",
+        "warm table lights"
+      ],
+      "animation_evidence": "Vendor describes dynamic colour/dimming and indirect curved-ceiling lighting. Still image inspected; exact movement is unverified.",
+      "scope": "Interior architectural cove; adapted exterior use is original",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "High for documented static appearance; exact motion unverified",
+      "photograph_inspected": true,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "fireclub",
+      "project": "Fire / Light Box",
+      "location": "Vauxhall, United Kingdom",
+      "source_url": "https://www.colorkinetics.com/global/showcase/fire",
+      "media_url": "https://www.colorkinetics.com/global/showcase/fire",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "arched ceiling",
+        "walls"
+      ],
+      "visible_colours": [
+        "RGB pixels documented; photo palette not inspected"
+      ],
+      "animation_evidence": "Vendor describes pixel video/light shows associated with musical beats. Our pulse is time-driven, not audio-reactive.",
+      "scope": "Interior entertainment installation; exterior patterns are adaptations",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "Medium for described lighting capability; exact visual sequence unverified",
+      "photograph_inspected": false,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "manhattan",
+      "project": "One Manhattan West",
+      "location": "New York City, USA",
+      "source_url": "https://na.traxon-ecue.com/project/one-manhattan-west/",
+      "media_url": "https://na.traxon-ecue.com/wp-content/uploads/sites/8/2023/03/Manhattan-West-Showcase_v2.pdf",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "vertical pixel runs",
+        "tower facades"
+      ],
+      "visible_colours": [
+        "RGB capability documented; photograph palette not inspected"
+      ],
+      "animation_evidence": "Vendor documents independently controlled RGB pixels in vertical runs. Specific synchronized chases are not evidenced.",
+      "scope": "Exterior facade",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "Medium for described lighting capability; exact visual sequence unverified",
+      "photograph_inspected": false,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "express",
+      "project": "Express Avenue Mall",
+      "location": "Chennai, India",
+      "source_url": "https://www.nicolaudie.com/tr/idn5105-91a4d-4310-express-avenue-mall-chennai-india/news-details.htm",
+      "media_url": "https://www.nicolaudie.com/tr/idn5105-91a4d-4310-express-avenue-mall-chennai-india/news-details.htm",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "mall facade"
+      ],
+      "visible_colours": [
+        "RGBW DMX capability documented; photograph palette not inspected"
+      ],
+      "animation_evidence": "Manufacturer documents controlled facade fixtures. Specific mosaic animation is not documented; this is our original design.",
+      "scope": "Exterior facade",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "Medium for described lighting capability; exact visual sequence unverified",
+      "photograph_inspected": false,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "denaina",
+      "project": "Dena\u2019ina Civic and Convention Center",
+      "location": "Anchorage, Alaska, USA",
+      "source_url": "https://na.traxon-ecue.com/project/denaina-civic-and-convention-center/",
+      "media_url": "https://na.traxon-ecue.com/wp-content/uploads/sites/8/2023/03/Dena_ina_Civic_and_Convention_Center_Showcase_v2.pdf",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "east facade",
+        "west facade"
+      ],
+      "visible_colours": [
+        "RGBW holiday/event scenes documented; photo palette not inspected"
+      ],
+      "animation_evidence": "Vendor documents colour changes for holidays and events. No specific wedding show or sparkle choreography is established.",
+      "scope": "Convention/event facade, not evidence of a wedding installation",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "Medium for described lighting capability; exact visual sequence unverified",
+      "photograph_inspected": false,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "signature",
+      "project": "Signature Bridge",
+      "location": "Delhi, India",
+      "source_url": "https://na.traxon-ecue.com/project/signature-bridge/",
+      "media_url": "https://na.traxon-ecue.com/project/signature-bridge/",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "cables",
+        "pylon",
+        "underdeck",
+        "pylon-head floors"
+      ],
+      "visible_colours": [
+        "coloured cables",
+        "4000K pylon documented"
+      ],
+      "animation_evidence": "Vendor documents themed dynamic lighting and distinct cable/pylon/underdeck treatment. Exact roofline chase timing is not evidenced.",
+      "scope": "Exterior facade",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "Medium for described lighting capability; exact visual sequence unverified",
+      "photograph_inspected": false,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "brihadeshwara",
+      "project": "Brihadeshwara Temple",
+      "location": "Thanjavur, Tamil Nadu, India",
+      "source_url": "https://www.colorkinetics.com/global/showcase/brihadeshwara-temple",
+      "media_url": "https://www.colorkinetics.com/global/showcase/brihadeshwara-temple",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "carved temple structures"
+      ],
+      "visible_colours": [
+        "not visually inspected"
+      ],
+      "animation_evidence": "Manufacturer documents architectural heritage illumination. No moving effect is inferred.",
+      "scope": "Exterior facade",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "Medium for described lighting capability; exact visual sequence unverified",
+      "photograph_inspected": false,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "howrah",
+      "project": "Howrah Bridge",
+      "location": "Kolkata, West Bengal, India",
+      "source_url": "https://www.colorkinetics.com/global/showcase/howrah-bridge",
+      "media_url": "https://www.colorkinetics.com/global/showcase/howrah-bridge",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "bridge structure",
+        "river-facing elevations"
+      ],
+      "visible_colours": [
+        "multiple scenes documented; photo palette not inspected"
+      ],
+      "animation_evidence": "Vendor documents daily/weekend/festival scene selection. This does not establish our wave/comet trajectories.",
+      "scope": "Exterior facade",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "Medium for described lighting capability; exact visual sequence unverified",
+      "photograph_inspected": false,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "someplace",
+      "project": "SomePlace Else, Sheraton",
+      "location": "Warsaw, Poland",
+      "source_url": "https://www.colorkinetics.com/global/showcase/someplace-else",
+      "media_url": "https://www.colorkinetics.com/global/showcase/someplace-else",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "glass exterior",
+        "bar",
+        "seating areas"
+      ],
+      "visible_colours": [
+        "RGB effects documented; photo palette not inspected"
+      ],
+      "animation_evidence": "Vendor describes animations and seasonal content without exact sequences.",
+      "scope": "Exterior facade",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "Medium for described lighting capability; exact visual sequence unverified",
+      "photograph_inspected": false,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "nobu",
+      "project": "Nobu Restaurant - OneZabeel",
+      "location": "Dubai, UAE",
+      "source_url": "https://chromacontrol.co/nobu-restaurent-onezabeel/",
+      "media_url": null,
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "not detailed"
+      ],
+      "visible_colours": [
+        "not documented"
+      ],
+      "animation_evidence": "Integrator lists DMX controls only. Insufficient colour/motion detail for an effect attribution.",
+      "scope": "Scope-only listing; not used to verify an animation",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "Low: controls scope only",
+      "photograph_inspected": false,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    },
+    {
+      "id": "gilt",
+      "project": "Gilt Restaurant & Bar",
+      "location": "New York City, USA",
+      "source_url": "https://www.colorkinetics.com/global/showcase/gilt",
+      "media_url": "https://www.colorkinetics.com/b-dam/color-kinetics/showcases/gilt/gilt2-s.jpg",
+      "media_type": "Project gallery / source photograph or PDF",
+      "architectural_zones": [
+        "faceted bar wall",
+        "dining area"
+      ],
+      "visible_colours": [
+        "lavender",
+        "warm gold",
+        "warm white"
+      ],
+      "animation_evidence": "Vendor describes coloured lighting on the faceted bar. Inspected still shows lavender accents and warm dining surfaces; no particular pulse is established.",
+      "scope": "Interior restaurant/bar; additional context reference",
+      "project_confidence": "High: named primary designer/manufacturer/government source",
+      "motion_confidence": "No frame-by-frame motion observed; exact trajectories/timing unverified",
+      "reference_confidence": "High for documented static appearance; exact motion unverified",
+      "photograph_inspected": true,
+      "accessed": "2026-11-09",
+      "attribution": "Context reference only. ASCENTECH animations are original inspired designs, not reproductions of this project."
+    }
+  ],
+  "method": "Primary-source documentation plus five inspected still photographs; no video motion verified."
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "file": "Individual-Effects/01-White-Chase-Forward.yme",
+    "name": "strip-01",
+    "SHA256": "39743b6d1183b3926e2b2477e60b9de1c7b0ee7e0376769a7bd15f1711cb4048",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      16,
+      62
+    ],
+    "uninterrupted_play_seconds_requested": 17,
+    "inspection": "PASS: saved-file reopen,8x1native Design motion and automatic loop; direct captured cells reviewed"
+  },
+  {
+    "file": "Individual-Effects/02-White-Chase-Reverse.yme",
+    "name": "strip-02",
+    "SHA256": "0f9760e502afdfefc646308026c2a14aca17c8c59794320278295b4b31d5f299",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      16,
+      62
+    ],
+    "uninterrupted_play_seconds_requested": 17,
+    "inspection": "PASS: saved-file reopen,8x1native Design motion and automatic loop; direct captured cells reviewed"
+  },
+  {
+    "file": "Individual-Effects/03-Cyan-Comet-Trail.yme",
+    "name": "strip-03",
+    "SHA256": "f97654a308920f50df11f18cc12ed6e4b3b84dcebdb2ad630727dd44aef00799",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      16,
+      62
+    ],
+    "uninterrupted_play_seconds_requested": 17,
+    "inspection": "PASS: saved-file reopen,8x1native Design motion and automatic loop; direct captured cells reviewed"
+  },
+  {
+    "file": "Individual-Effects/04-Symmetric-Centre-Wave.yme",
+    "name": "strip-04",
+    "SHA256": "a31d11a739f9006a655ee68b0a77d69c47e39fad99c0b12f80bfd26a25b93715",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      16,
+      62
+    ],
+    "uninterrupted_play_seconds_requested": 17,
+    "inspection": "PASS: saved-file reopen,8x1native Design motion and automatic loop; direct captured cells reviewed"
+  },
+  {
+    "file": "Individual-Effects/05-Rainbow-Flow.yme",
+    "name": "strip-05",
+    "SHA256": "b5b0865804b8a209f4401f12339cdd386d199065268032d89ada5e38ba9ae969",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      16,
+      96
+    ],
+    "uninterrupted_play_seconds_requested": 22.6,
+    "inspection": "PASS: saved-file reopen,8x1native Design motion and automatic loop; direct captured cells reviewed"
+  },
+  {
+    "file": "Individual-Effects/06-Gentle-Breathing-Glow.yme",
+    "name": "strip-06",
+    "SHA256": "f373e362a34c3946c576e3e082d5e164149f6ac8680d904a2ee739b9f4e1948f",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      16,
+      128
+    ],
+    "uninterrupted_play_seconds_requested": 29.0,
+    "inspection": "PASS: saved-file reopen,8x1native Design motion and automatic loop; direct captured cells reviewed"
+  },
+  {
+    "file": "Individual-Effects/07-Soft-Twinkle.yme",
+    "name": "strip-07",
+    "SHA256": "1311bb2b0e0d22f66a81c7e03621b58c0d34d45f63ca28ebfd7158ae06f965bb",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      4,
+      16,
+      78
+    ],
+    "uninterrupted_play_seconds_requested": 19.0,
+    "inspection": "PASS: saved-file reopen,8x1native Design motion and automatic loop; direct captured cells reviewed"
+  },
+  {
+    "file": "Mixed-Shows/08-Mix-Corporate-Calm.yme",
+    "name": "strip-08",
+    "SHA256": "b53a93e165ab8a54901f96bc617333636cf8eaaa3a38a098423af5d9a5247085",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      16,
+      84,
+      153
+    ],
+    "uninterrupted_play_seconds_requested": 48,
+    "inspection": "PASS: saved-file reopen,8x1native Design motion and automatic loop; direct captured cells reviewed"
+  },
+  {
+    "file": "Mixed-Shows/09-Mix-Colour-Play.yme",
+    "name": "strip-09",
+    "SHA256": "57e4c0f3d52dc594e2b57fbbe854a6d7feccb2ba56bbcd602a3a903d8a4ded42",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      16,
+      118,
+      186
+    ],
+    "uninterrupted_play_seconds_requested": 58,
+    "inspection": "PASS: saved-file reopen,8x1native Design motion and automatic loop; direct captured cells reviewed"
+  },
+  {
+    "file": "Mixed-Shows/10-Mix-All-Seven-Demo.yme",
+    "name": "strip-10",
+    "SHA256": "4d7ec73ce4f60daad0646846b47a8ec05e7f9a7504cd8a100209ba76b7c3c818",
+    "opened_saved_file": true,
+    "no_load_error_observed": true,
+    "seek_samples": [
+      16,
+      52,
+      88,
+      124,
+      160,
+      213,
+      282
+    ],
+    "uninterrupted_play_seconds_requested": 70,
+    "inspection": "PASS: saved-file reopen,8x1native Design motion and automatic loop; direct captured cells reviewed"
+  }
+]

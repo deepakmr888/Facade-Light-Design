@@ -1,0 +1,68 @@
+{
+  "file": "Mixed-Shows/Ascentech-Show-01-Corporate-Premium.yme",
+  "frames": 1150,
+  "timeline": [
+    {
+      "name": "effect-13",
+      "file": "Individual-Effects/13-Gold-White-Luxury-Shimmer.yme",
+      "start": 1,
+      "end": 240,
+      "repeats": 2
+    },
+    {
+      "name": "dark-transition",
+      "start": 241,
+      "end": 248
+    },
+    {
+      "name": "effect-14",
+      "file": "Individual-Effects/14-Corporate-Cyan-Green-Flow.yme",
+      "start": 249,
+      "end": 488,
+      "repeats": 2
+    },
+    {
+      "name": "dark-transition",
+      "start": 489,
+      "end": 496
+    },
+    {
+      "name": "effect-15",
+      "file": "Individual-Effects/15-Gentle-Neon-Pulse.yme",
+      "start": 497,
+      "end": 626,
+      "repeats": 1
+    },
+    {
+      "name": "dark-transition",
+      "start": 627,
+      "end": 634
+    },
+    {
+      "name": "effect-03",
+      "file": "Individual-Effects/03-Single-Comet-with-Trail.yme",
+      "start": 635,
+      "end": 874,
+      "repeats": 2
+    },
+    {
+      "name": "dark-transition",
+      "start": 875,
+      "end": 882
+    },
+    {
+      "name": "effect-18",
+      "file": "Individual-Effects/18-Breathing-Full-Matrix-Glow.yme",
+      "start": 883,
+      "end": 1142,
+      "repeats": 2
+    },
+    {
+      "name": "dark-transition",
+      "start": 1143,
+      "end": 1150
+    }
+  ],
+  "transition": "8native dark frames, no crossfade",
+  "timing": "Await actual uninterrupted recorded cycle measurement"
+}

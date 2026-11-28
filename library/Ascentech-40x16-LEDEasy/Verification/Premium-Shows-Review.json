@@ -1,0 +1,407 @@
+{
+  "1": {
+    "status": "PASS",
+    "file": "Mixed-Shows/Ascentech-Show-01-Corporate-Premium.yme",
+    "frames": 1150,
+    "observed_cycle_seconds": 53.943269400000005,
+    "timing_uncertainty_s": "approximately one capture interval (0.2s) plus screenshot overhead",
+    "wrap_times_s": [
+      53.468270399999994,
+      107.4115398
+    ],
+    "transitions": "8native dark frames between effects and before restart; no true crossfade claimed",
+    "blocks": [
+      {
+        "block": {
+          "name": "effect-13",
+          "file": "Individual-Effects/13-Gold-White-Luxury-Shimmer.yme",
+          "start": 1,
+          "end": 240,
+          "repeats": 2
+        },
+        "captured_samples": 115,
+        "distinct_patterns": 39,
+        "first_counter": "15",
+        "last_counter": "163"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 241,
+          "end": 248
+        },
+        "captured_samples": 3,
+        "distinct_patterns": 2,
+        "first_counter": "244",
+        "last_counter": "247"
+      },
+      {
+        "block": {
+          "name": "effect-14",
+          "file": "Individual-Effects/14-Corporate-Cyan-Green-Flow.yme",
+          "start": 249,
+          "end": 488,
+          "repeats": 2
+        },
+        "captured_samples": 87,
+        "distinct_patterns": 6,
+        "first_counter": "249",
+        "last_counter": "483"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 489,
+          "end": 496
+        },
+        "captured_samples": 4,
+        "distinct_patterns": 2,
+        "first_counter": "491",
+        "last_counter": "494"
+      },
+      {
+        "block": {
+          "name": "effect-15",
+          "file": "Individual-Effects/15-Gentle-Neon-Pulse.yme",
+          "start": 497,
+          "end": 626,
+          "repeats": 1
+        },
+        "captured_samples": 46,
+        "distinct_patterns": 23,
+        "first_counter": "501",
+        "last_counter": "622"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 627,
+          "end": 634
+        },
+        "captured_samples": 4,
+        "distinct_patterns": 2,
+        "first_counter": "627",
+        "last_counter": "633"
+      },
+      {
+        "block": {
+          "name": "effect-03",
+          "file": "Individual-Effects/03-Single-Comet-with-Trail.yme",
+          "start": 635,
+          "end": 874,
+          "repeats": 2
+        },
+        "captured_samples": 87,
+        "distinct_patterns": 40,
+        "first_counter": "638",
+        "last_counter": "869"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 875,
+          "end": 882
+        },
+        "captured_samples": 3,
+        "distinct_patterns": 2,
+        "first_counter": "878",
+        "last_counter": "881"
+      },
+      {
+        "block": {
+          "name": "effect-18",
+          "file": "Individual-Effects/18-Breathing-Full-Matrix-Glow.yme",
+          "start": 883,
+          "end": 1142,
+          "repeats": 2
+        },
+        "captured_samples": 94,
+        "distinct_patterns": 33,
+        "first_counter": "884",
+        "last_counter": "1137"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 1143,
+          "end": 1150
+        },
+        "captured_samples": 4,
+        "distinct_patterns": 2,
+        "first_counter": "1143",
+        "last_counter": "1149"
+      }
+    ],
+    "SHA256": "8b6bb25860478a288bb0cd2d7766e21b5d9e6aa40190672f53a57e25812686c5"
+  },
+  "2": {
+    "status": "PASS",
+    "file": "Mixed-Shows/Ascentech-Show-02-Colour-Festival.yme",
+    "frames": 1546,
+    "observed_cycle_seconds": 72.6274263,
+    "timing_uncertainty_s": "approximately one capture interval (0.2s) plus screenshot overhead",
+    "wrap_times_s": [
+      71.8227235,
+      144.4501498
+    ],
+    "transitions": "8native dark frames between effects and before restart; no true crossfade claimed",
+    "blocks": [
+      {
+        "block": {
+          "name": "effect-05",
+          "file": "Individual-Effects/05-Horizontal-Rainbow-Wave.yme",
+          "start": 1,
+          "end": 294,
+          "repeats": 2
+        },
+        "captured_samples": 148,
+        "distinct_patterns": 39,
+        "first_counter": "17",
+        "last_counter": "227"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 295,
+          "end": 302
+        },
+        "captured_samples": 3,
+        "distinct_patterns": 1,
+        "first_counter": "298",
+        "last_counter": "302"
+      },
+      {
+        "block": {
+          "name": "effect-09",
+          "file": "Individual-Effects/09-Diagonal-Colour-Sweep.yme",
+          "start": 303,
+          "end": 596,
+          "repeats": 2
+        },
+        "captured_samples": 107,
+        "distinct_patterns": 34,
+        "first_counter": "303",
+        "last_counter": "592"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 597,
+          "end": 604
+        },
+        "captured_samples": 4,
+        "distinct_patterns": 2,
+        "first_counter": "599",
+        "last_counter": "603"
+      },
+      {
+        "block": {
+          "name": "effect-04",
+          "file": "Individual-Effects/04-Dual-Opposing-Comets.yme",
+          "start": 605,
+          "end": 844,
+          "repeats": 2
+        },
+        "captured_samples": 86,
+        "distinct_patterns": 38,
+        "first_counter": "609",
+        "last_counter": "841"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 845,
+          "end": 852
+        },
+        "captured_samples": 4,
+        "distinct_patterns": 3,
+        "first_counter": "845",
+        "last_counter": "852"
+      },
+      {
+        "block": {
+          "name": "effect-07",
+          "file": "Individual-Effects/07-Vertical-Waterfall.yme",
+          "start": 853,
+          "end": 1140,
+          "repeats": 3
+        },
+        "captured_samples": 104,
+        "distinct_patterns": 16,
+        "first_counter": "856",
+        "last_counter": "1136"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 1141,
+          "end": 1148
+        },
+        "captured_samples": 4,
+        "distinct_patterns": 3,
+        "first_counter": "1142",
+        "last_counter": "1147"
+      },
+      {
+        "block": {
+          "name": "effect-18",
+          "file": "Individual-Effects/18-Breathing-Full-Matrix-Glow.yme",
+          "start": 1149,
+          "end": 1538,
+          "repeats": 3
+        },
+        "captured_samples": 142,
+        "distinct_patterns": 33,
+        "first_counter": "1153",
+        "last_counter": "1534"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 1539,
+          "end": 1546
+        },
+        "captured_samples": 3,
+        "distinct_patterns": 2,
+        "first_counter": "1541",
+        "last_counter": "1544"
+      }
+    ],
+    "SHA256": "14cfee4b0608b3a504a25ebe7d2e70b50c23ba0fd96271be7b4c84aafc7dcd07"
+  },
+  "3": {
+    "status": "PASS",
+    "file": "Mixed-Shows/Ascentech-Show-03-Futuristic.yme",
+    "frames": 1259,
+    "observed_cycle_seconds": 58.945378,
+    "timing_uncertainty_s": "approximately one capture interval (0.2s) plus screenshot overhead",
+    "wrap_times_s": [
+      58.425228499999996,
+      117.3706065
+    ],
+    "transitions": "8native dark frames between effects and before restart; no true crossfade claimed",
+    "blocks": [
+      {
+        "block": {
+          "name": "effect-20",
+          "file": "Individual-Effects/20-Synchronized-Row-Wave.yme",
+          "start": 1,
+          "end": 240,
+          "repeats": 2
+        },
+        "captured_samples": 115,
+        "distinct_patterns": 20,
+        "first_counter": "18",
+        "last_counter": "164"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 241,
+          "end": 248
+        },
+        "captured_samples": 4,
+        "distinct_patterns": 2,
+        "first_counter": "242",
+        "last_counter": "247"
+      },
+      {
+        "block": {
+          "name": "effect-11",
+          "file": "Individual-Effects/11-Centre-Out-Expansion.yme",
+          "start": 249,
+          "end": 488,
+          "repeats": 2
+        },
+        "captured_samples": 88,
+        "distinct_patterns": 20,
+        "first_counter": "253",
+        "last_counter": "486"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 489,
+          "end": 496
+        },
+        "captured_samples": 3,
+        "distinct_patterns": 1,
+        "first_counter": "491",
+        "last_counter": "496"
+      },
+      {
+        "block": {
+          "name": "effect-10",
+          "file": "Individual-Effects/10-Alternating-Row-Chase.yme",
+          "start": 497,
+          "end": 736,
+          "repeats": 2
+        },
+        "captured_samples": 89,
+        "distinct_patterns": 40,
+        "first_counter": "497",
+        "last_counter": "735"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 737,
+          "end": 744
+        },
+        "captured_samples": 2,
+        "distinct_patterns": 1,
+        "first_counter": "741",
+        "last_counter": "740"
+      },
+      {
+        "block": {
+          "name": "effect-09",
+          "file": "Individual-Effects/09-Diagonal-Colour-Sweep.yme",
+          "start": 745,
+          "end": 1038,
+          "repeats": 2
+        },
+        "captured_samples": 110,
+        "distinct_patterns": 36,
+        "first_counter": "746",
+        "last_counter": "1038"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 1039,
+          "end": 1046
+        },
+        "captured_samples": 2,
+        "distinct_patterns": 1,
+        "first_counter": "1043",
+        "last_counter": "1043"
+      },
+      {
+        "block": {
+          "name": "effect-21",
+          "file": "Individual-Effects/21-Ascentech-Scrolling-Name.yme",
+          "start": 1047,
+          "end": 1251,
+          "repeats": 1
+        },
+        "captured_samples": 75,
+        "distinct_patterns": 75,
+        "first_counter": "1048",
+        "last_counter": "1246"
+      },
+      {
+        "block": {
+          "name": "dark-transition",
+          "start": 1252,
+          "end": 1259
+        },
+        "captured_samples": 4,
+        "distinct_patterns": 2,
+        "first_counter": "1253",
+        "last_counter": "1257"
+      }
+    ],
+    "SHA256": "673f6734258172e8203be9faf9c73e9ab8fac51f65a1409b1e057bd91cee892b"
+  }
+}

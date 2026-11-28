@@ -1,0 +1,23 @@
+[
+    {
+        "duration_seconds":  63.8,
+        "width":  1280,
+        "file":  "01-Ocean-Scroll-Demo.avi",
+        "height":  720,
+        "opened":  true
+    },
+    {
+        "duration_seconds":  61.199999999999996,
+        "width":  1280,
+        "file":  "02-Aurora-Wave-Demo.avi",
+        "height":  720,
+        "opened":  true
+    },
+    {
+        "duration_seconds":  72.2,
+        "width":  1280,
+        "file":  "03-Tile-Typewriter-Demo.avi",
+        "height":  720,
+        "opened":  true
+    }
+]
