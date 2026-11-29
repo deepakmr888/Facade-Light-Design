@@ -25,6 +25,8 @@ If the LEDEasy screen differs from the tested build, add `--prepare-only`. Open 
 
 ## Saved designs and scripts
 
+- [Project-001 RSAOMI client presentation](projects/Project-001/README.md) contains the single-row façade model, source references and a local MP4 regeneration command.
+
 - The latest Suruchi designs are in [the correction library](library/Suruchi-Reference-Correction-20261029-191134). Start with `01-Suruchi-Vertical-R2.yme` and `02-Suruchi-Balcony-Final.yme`. The source maps, effect recipe, motion models and earlier versions are included.
 - [The native library](library) also includes saved board, strip, text, practice and RGBW YME projects. Subfolder scripts are original project source. Some historical scripts expect prior capture files, a specific desktop session, or original external references. Use the root generator as the supported entry point.
 - The tested native export route produces DAT/CFG for a compatible controller. The existing T-8000ACC unit in the project rejected this format and uses LED files. Confirm your target before commissioning. The root generator creates RGB animation frames. Independent white-channel programming and hardware playback require separate validation.
