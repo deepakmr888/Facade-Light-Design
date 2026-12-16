@@ -1,0 +1,91 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Facade Lighting Designer</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header>
+  <div><h1>Facade Lighting Designer</h1><p>Configure controller slots, test pixel addresses, and prepare a LEDEasy program.</p></div>
+  <button id="export" class="primary">Export for LEDEasy</button>
+</header>
+<main>
+  <section class="designs" aria-labelledby="design-title">
+    <h2 id="design-title">Saved designs</h2>
+    <button id="new-program" class="primary" type="button">New program</button>
+    <form id="save-design" class="tools">
+      <label>Design name <input id="design-name" required maxlength="80" placeholder="e.g. Main entrance"></label>
+      <button type="submit">Save design</button>
+    </form>
+    <form id="open-design" class="tools">
+      <label>Choose a saved design <select id="saved-design" required></select></label>
+      <button id="open-saved" type="submit">Open design</button>
+    </form>
+    <p id="design-status" role="status"></p>
+  </section>
+  <section aria-labelledby="controller-title">
+    <h2 id="controller-title">8-slot controller</h2>
+    <nav id="slots" aria-label="Controller slots"></nav>
+    <form id="controller-export" class="tools controller-export">
+      <label>DAT filename <input id="dat-filename" placeholder="e.g. 42 or Main Entrance" maxlength="84" required></label>
+      <button id="export-controller" class="primary" type="submit">Download DAT for all slots</button>
+      <button id="export-mapped" type="submit" hidden>Download mapped slots only</button>
+    </form>
+    <p id="controller-profile-status"></p>
+    <p id="controller-export-status" role="status"></p>
+    <details class="controller-export">
+      <summary>Controller row mapping</summary>
+      <p>Set the DAT row that drives each physical slot. Leave unverified slots blank.</p>
+      <form id="save-controller-profile" class="tools">
+        <div id="controller-rows" class="tools"></div>
+        <button type="submit">Save controller mapping</button>
+      </form>
+      <p id="controller-profile-edit-status" role="status"></p>
+    </details>
+  </section>
+  <div class="workspace">
+    <section id="configuration" aria-labelledby="config-title">
+      <h2 id="config-title">Slot setup</h2>
+      <div id="settings"></div>
+    </section>
+    <section aria-labelledby="diagram-title">
+      <div class="heading"><div><h2 id="diagram-title">Wiring and pixel preview</h2><p>Follow each slot down through its lights in wiring order.</p></div>
+        <button id="play" class="primary" aria-pressed="false">Play demo</button>
+      </div>
+      <div class="live-option">
+        <button id="connect-controller" type="button">Connect to controller</button>
+        <label><input id="live-output" type="checkbox"> Send demo to controller over LAN</label>
+      </div>
+      <p id="live-status" role="status"></p>
+      <div class="tools">
+        <label>Pixel color <input id="picker" type="color" value="#ffb85c"></label>
+        <label>RGB hex <input id="hex" type="text" value="#FFB85C" placeholder="#RRGGBB" maxlength="7" size="8" spellcheck="false"></label>
+        <button id="apply" disabled>Apply to selected</button>
+        <button id="remove" disabled>Remove color</button>
+        <button id="clear" disabled>Clear selection</button>
+      </div>
+      <p id="selection">Select pixel dots across any lights, or select an entire light.</p>
+      <div id="diagram"></div>
+    </section>
+  </div>
+  <p id="status" role="status"></p>
+</main>
+<dialog id="connection-dialog" aria-labelledby="connection-title">
+  <h2 id="connection-title">Connect to controller</h2>
+  <form id="connection-form">
+    <label>Controller IPv4 address
+      <input id="connection-ip" required maxlength="15" placeholder="192.168.1.80"
+             autocomplete="off" spellcheck="false" autofocus>
+    </label>
+    <p id="connection-status" role="status"></p>
+    <div class="tools">
+      <button id="connection-proceed" class="primary" type="submit">Proceed</button>
+      <button id="connection-close" type="button">Close</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>

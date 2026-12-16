@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three-slot LAN test</title>
+<style>
+body { background: #0e1722; color: #edf5fc; font: 1rem system-ui; margin: 4rem auto; max-width: 36rem; padding: 0 1.5rem; }
+button { padding: .7rem 1rem; margin: 0 .4rem .4rem 0; border: 0; border-radius: .4rem; font: inherit; cursor: pointer; }
+.programs { display: grid; grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr)); gap: .35rem; margin: .5rem 0 1rem; }
+.programs button { margin: 0; }
+.programs button[aria-pressed="true"] { background: #79dce3; }
+#next { background: #79dce3; color: #091923; }
+button:disabled { opacity: .5; cursor: default; }
+</style>
+<h1>Three-slot LAN test</h1>
+<p>Set the controller to Art-Net mode with fixtures on slots 1, 2 and 3.</p>
+<h2 id="current">Loading programs</h2>
+<p id="status" role="status"></p>
+<button id="next" disabled>Start WT.DAT</button>
+<button id="stop" disabled>Stop and turn lights off</button>
+<p id="confirmed"></p>
+<div id="programs"></div>
+<script>
+const current = document.querySelector('#current');
+const status = document.querySelector('#status');
+const next = document.querySelector('#next');
+const stop = document.querySelector('#stop');
+const confirmed = document.querySelector('#confirmed');
+const slots = [1, 2, 3].map(number => ({
+  number, counts: [1], mode: 'DMX RGBW', start: 1, datLayout: 'floodlight-group'
+}));
+let programs = [];
+let index = 0;
+const checked = new Set();
+const programButtons = [];
+let session = null;
+let pending = Promise.resolve();
+let startedAt = 0;
+let timer;
+
+async function send(action, owner, payload = {}) {
+  const response = await fetch('/live', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({action, session: owner, ...payload}),
+    keepalive: action === 'stop'
+  });
+  if (!response.ok) throw new Error(await response.text());
+}
+
+function updateProgramButtons(busy = false) {
+  programButtons.forEach((button, position) => {
+    button.disabled = busy;
+    button.setAttribute('aria-pressed', String(Boolean(session) && position === index));
+  });
+}
+
+function showReady() {
+  updateProgramButtons();
+  const program = programs[index];
+  current.textContent = program ? `${index + 1} / ${programs.length} · ${program.name}.DAT` : 'Test complete';
+  next.textContent = program ? `Start ${program.name}.DAT` : 'All programs confirmed';
+  next.disabled = !program;
+  stop.disabled = true;
+}
+
+function updateControls() {
+  updateProgramButtons();
+  const following = programs[index + 1];
+  next.textContent = following ? `Confirm and play ${following.name}.DAT` : 'Confirm and finish';
+  next.disabled = false;
+  stop.disabled = false;
+}
+
+async function end() {
+  clearTimeout(timer);
+  const owner = session;
+  session = null;
+  if (!owner) return;
+  await pending.catch(() => {});
+  await send('stop', owner);
+}
+
+function queueFrame(owner) {
+  if (session !== owner) return;
+  const frames = programs[index].frames;
+  const frame = Math.floor((performance.now() - startedAt) / 50) % frames.length;
+  pending = send('frame', owner, {rgb: frames[frame]});
+  pending.then(() => {
+    if (session === owner) timer = setTimeout(() => queueFrame(owner), 50);
+  }).catch(async error => {
+    if (session !== owner) return;
+    await end().catch(() => {});
+    showReady();
+    status.textContent = error.message;
+  });
+}
+
+async function play(position) {
+  next.disabled = stop.disabled = true;
+  updateProgramButtons(true);
+  try {
+    await end();
+    index = position;
+    const program = programs[index];
+    if (!program) {
+      showReady();
+      status.textContent = 'Live output stopped.';
+      return;
+    }
+    current.textContent = `${index + 1} / ${programs.length} ? ${program.name}.DAT`;
+    const owner = crypto.randomUUID();
+    session = owner;
+    pending = send('start', owner, {slots, frames: 1, rgb: program.frames[0]});
+    await pending;
+    if (session !== owner) return;
+    startedAt = performance.now();
+    status.textContent = 'Playing over LAN.';
+    updateControls();
+    queueFrame(owner);
+  } catch (error) {
+    await end().catch(() => {});
+    showReady();
+    status.textContent = error.message;
+  }
+}
+
+next.onclick = () => {
+  if (!session) return play(index);
+  checked.add(index);
+  confirmed.textContent = `${checked.size} of ${programs.length} effects confirmed.`;
+  return play(index + 1);
+};
+
+stop.onclick = async () => {
+  next.disabled = stop.disabled = true;
+  updateProgramButtons(true);
+  try {
+    await end();
+    status.textContent = 'Live output stopped.';
+  } catch (error) {
+    status.textContent = error.message;
+  }
+  showReady();
+};
+window.addEventListener('pagehide', () => { void end().catch(() => {}); });
+fetch('/programs').then(response => {
+  if (!response.ok) throw new Error('Could not load programs.');
+  return response.json();
+}).then(data => {
+  programs = data;
+  const container = document.querySelector('#programs');
+  const groups = [
+    ['Steady colors', 8], ['Fade together', 8], ['Fade from slot 1 to slot 3', 8],
+    ['Rainbow effects', 4], ['Tricolor', 3], ['Red and dark green', 3], ['Blush pink and gold', 3]
+  ];
+  let first = 0;
+  groups.forEach(([label, count]) => {
+    const heading = document.createElement('h3');
+    heading.textContent = label;
+    const grid = document.createElement('div');
+    grid.className = 'programs';
+    programs.slice(first, first + count).forEach((program, offset) => {
+      const position = first + offset;
+      const button = document.createElement('button');
+      button.textContent = `${program.name}.DAT`;
+      button.onclick = () => play(position);
+      programButtons.push(button);
+      grid.append(button);
+    });
+    first += count;
+    container.append(heading, grid);
+  });
+  showReady();
+}).catch(error => { status.textContent = error.message; });
+</script>
+</html>
